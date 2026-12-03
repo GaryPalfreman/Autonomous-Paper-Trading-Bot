@@ -1,14 +1,14 @@
 # Autonomous Paper Portfolio — Latest Update
 
-Generated: 2026-12-02T11:29:14.462615+00:00
-Market open: No
-Portfolio value: **$947.53** (-5.25%)
-Cash: **$757.01**
-Invested: **$190.52**
-Realised P/L: **$-50.87**
-SPY benchmark: **$971.17** (-2.88%)
-Excess return vs SPY: **-2.36%**
-Long-term simulated goal: **$1,000,000** (0.0948% complete; 1,055.4x remaining)
+Generated: 2026-12-03T15:26:23.809617+00:00
+Market open: Yes
+Portfolio value: **$951.28** (-4.87%)
+Cash: **$951.28**
+Invested: **$0.00**
+Realised P/L: **$-48.72**
+SPY benchmark: **$966.90** (-3.31%)
+Excess return vs SPY: **-1.56%**
+Long-term simulated goal: **$1,000,000** (0.0951% complete; 1,051.2x remaining)
 
 ## Market research
 - Regime: **NEUTRAL** (breadth above 20-day average: 62%)
@@ -16,19 +16,17 @@ Long-term simulated goal: **$1,000,000** (0.0948% complete; 1,055.4x remaining)
 - New entries allowed: **Yes**
 
 ## Positions
-| Symbol | Quantity | Average | Latest | Value | Unrealised P/L |
-|---|---:|---:|---:|---:|---:|
-| COST | 0.11833 | $1080.91 | $1077.57 | $127.51 | $-0.40 |
-| XLP | 0.69609 | $92.25 | $90.53 | $63.01 | $-1.20 |
+No open positions.
 
 ## Trades this cycle
-- No trades. Holding cash or existing positions was the highest-ranked decision.
+- **SELL COST** — $130.64 at $1104.02: Time exit after 21 days
+- **SELL XLP** — $63.64 at $91.42: Time exit after 28 days
 
 ## Highest-ranked signals
-- **XLC +0.70** — 5d +7.0%; 20d +10.6%; vs SPY +12.3%; RSI 55; volume 1.5x; volatility 28.2%; news +0.00
-- **META +0.56** — 5d +8.4%; 20d +6.8%; vs SPY +8.6%; RSI 55; volume 1.0x; volatility 49.6%; news +0.25
-- **GOOGL +0.52** — 5d +5.7%; 20d +6.9%; vs SPY +8.6%; RSI 52; volume 0.9x; volatility 46.4%; news +0.00
-- **TSLA +0.46** — 5d +9.9%; 20d +4.8%; vs SPY +6.6%; RSI 60; volume 0.9x; volatility 76.0%; news +0.33
-- **GE +0.44** — 5d +4.9%; 20d +6.7%; vs SPY +8.5%; RSI 46; volume 0.6x; volatility 38.4%; news +0.00
+- **TSLA +0.52** — 5d +11.9%; 20d +10.5%; vs SPY +14.5%; RSI 62; volume 0.2x; volatility 74.4%; news +0.11
+- **COST +0.35** — 5d +1.7%; 20d +8.5%; vs SPY +12.6%; RSI 61; volume 0.3x; volatility 17.9%; news +0.00
+- **GE +0.32** — 5d +6.7%; 20d +2.7%; vs SPY +6.7%; RSI 55; volume 0.2x; volatility 37.1%; news +0.00
+- **AVGO +0.29** — 5d +12.5%; 20d +3.9%; vs SPY +7.9%; RSI 47; volume 0.1x; volatility 84.8%; news +0.22
+- **XLI +0.28** — 5d +5.5%; 20d +1.4%; vs SPY +5.5%; RSI 55; volume 0.3x; volatility 31.2%; news +0.00
 
 > Educational simulation only. It cannot submit real brokerage orders.
