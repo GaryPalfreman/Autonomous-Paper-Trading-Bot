@@ -1,19 +1,91 @@
 {
   "benchmark_above_20d_average": false,
   "benchmark_above_50d_average": false,
-  "benchmark_price": 728.16,
+  "benchmark_price": 728.21,
   "benchmark_symbol": "SPY",
   "breadth_above_20d_average": 0.540541,
   "data_feed": "iex",
   "data_source": "Alpaca Market Data",
-  "generated_at": "2026-12-04T21:17:22.012156+00:00",
-  "latest_market_timestamp": "2026-12-04T21:17:18.807777409Z",
+  "generated_at": "2026-12-05T02:58:05.121876+00:00",
+  "latest_market_timestamp": "2026-12-04T21:56:03.713014273Z",
   "market_is_open": false,
   "new_entries_allowed": false,
   "news_articles_reviewed": 50,
   "next_close": "2026-12-07T16:00:00-05:00",
   "next_open": "2026-12-07T09:30:00-05:00",
   "recent_news": [
+    {
+      "created_at": "2026-12-05T01:01:56Z",
+      "headline": "Walmart Executive Vice President Sells Shares",
+      "source": "fiscal.ai",
+      "symbols": [
+        "WMT"
+      ],
+      "url": "https://www.moomoo.com/stock/WMT-CA?chain_id=Name1K9-3FXPhg.1lfo5sg&global_content=%7B%22promote_id%22%3A%22%22,%22sub_promote_id%22%3A64,%22subpromote_id%22%3A%22%22,%22f%22%3A%22www.moomoo.com%2Fcommunity%2Fprofile%2Fmichael-mccarthy-ceo-151064678%22%7D"
+    },
+    {
+      "created_at": "2026-12-05T01:01:40Z",
+      "headline": "Jefferies Maintains Buy Rating and Raises Chevron Price Target",
+      "source": "fiscal.ai",
+      "symbols": [
+        "CVX"
+      ],
+      "url": "https://www.moomoo.com/news/post/1006748709/jefferies-maintains-chevron-cvxus-with-buy-rating-raises-target-price"
+    },
+    {
+      "created_at": "2026-12-05T01:01:16Z",
+      "headline": "Rain Acquires Dipocket to Expand European Payments Infrastructure",
+      "source": "fiscal.ai",
+      "symbols": [
+        "MA"
+      ],
+      "url": "https://www.letsmoney.com.br/internacional/rain-compra-dipocket-cartoes-euro-libra-europa/"
+    },
+    {
+      "created_at": "2026-12-05T00:02:03Z",
+      "headline": "Analyst Coverage Updates for Broadcom Inc.",
+      "source": "fiscal.ai",
+      "symbols": [
+        "AVGO"
+      ],
+      "url": "https://www.marketscreener.com/news/fubon-securities-adjusts-price-target-on-broadcom-to-450-from-600-ce7851d2db81f222"
+    },
+    {
+      "created_at": "2026-12-05T00:01:35Z",
+      "headline": "JPMorgan Chase in Talks to Sell Barclays' Paris Headquarters",
+      "source": "fiscal.ai",
+      "symbols": [
+        "JPM"
+      ],
+      "url": "https://www.moomoo.com/news/post/1006736864/market-chatter-jpmorgan-in-talks-to-sell-barclays-paris-office"
+    },
+    {
+      "created_at": "2026-12-04T21:32:04Z",
+      "headline": "Eli Lilly Launches Oral GLP-1 Weight-Loss Drug Orforglipron in China",
+      "source": "fiscal.ai",
+      "symbols": [
+        "LLY"
+      ],
+      "url": "https://www.moomoo.com/stock/LLY-US?chain_id=Name1K9-3FXPhg.1lh5hr0&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2F02423-HK%22%7D"
+    },
+    {
+      "created_at": "2026-12-04T21:31:37Z",
+      "headline": "The Home Depot Enhances Material List Builder AI Tool",
+      "source": "fiscal.ai",
+      "symbols": [
+        "HD"
+      ],
+      "url": "https://www.pymnts.com/news/retail/2026/home-depot-expands-ai-planning-tool-to-lock-in-pro-loyalty/"
+    },
+    {
+      "created_at": "2026-12-04T21:31:31Z",
+      "headline": "Thredd Partners with Visa to Expand Agentic Commerce Capabilities",
+      "source": "fiscal.ai",
+      "symbols": [
+        "V"
+      ],
+      "url": "https://af.net/realtime/thredd-brings-visa-agentic-commerce-tools-to-apac-issuers/"
+    },
     {
       "created_at": "2026-12-04T20:02:09Z",
       "headline": "Walmart of Mexico and Central America Reopens Stores in Nuevo Le\u00f3n",
@@ -121,161 +193,89 @@
         "NFLX"
       ],
       "url": "https://www.barchart.com/story/news/9140815/the-us-opposes-a-proposal-to-change-the-way-the-bbc-is-funded-in-the-uk-here-s-what-to-know"
-    },
-    {
-      "created_at": "2026-12-04T16:01:38Z",
-      "headline": "ExxonMobil Joins EcoDesignBlade Project for Sustainable Wind Turbine Blades",
-      "source": "fiscal.ai",
-      "symbols": [
-        "XOM"
-      ],
-      "url": "https://news.europawire.eu/rwe-and-nordex-launch-four-year-trial-to-make-wind-turbine-blades-recyclable-at-industrial-scale/2026/12/04/16/30/06/191780/"
-    },
-    {
-      "created_at": "2026-12-04T16:01:37Z",
-      "headline": "Paywint Adds Push-to-Card Functionality via Mastercard Send",
-      "source": "fiscal.ai",
-      "symbols": [
-        "MA"
-      ],
-      "url": "https://www.einpresswire.com/article/960683513/paywint-adds-push-to-card-bringing-more-flexibility-to-business-payouts"
-    },
-    {
-      "created_at": "2026-12-04T16:01:36Z",
-      "headline": "Visa Economic Empowerment Institute Launches Financial Connectivity Indicator",
-      "source": "fiscal.ai",
-      "symbols": [
-        "V"
-      ],
-      "url": "https://natlawreview.com/press-releases/new-visa-data-tool-measures-financial-connectivity-across-42-economies"
-    },
-    {
-      "created_at": "2026-12-04T14:31:39Z",
-      "headline": "GE Aerospace Announces \u00a330 Million Investment in Prestwick Facility",
-      "source": "fiscal.ai",
-      "symbols": [
-        "GE"
-      ],
-      "url": "https://avi-go.com/news/articles/ffb895e1968e7143138a7bef2d835ab9"
-    },
-    {
-      "created_at": "2026-12-04T14:31:29Z",
-      "headline": "Walmart Named Corporate Inductee for 2027 Advertising Hall of Fame",
-      "source": "fiscal.ai",
-      "symbols": [
-        "WMT"
-      ],
-      "url": "https://www.prnewswire.com/news-releases/aaf-announces-the-advertising-hall-of-fame-class-of-2027-302957399.html"
-    },
-    {
-      "created_at": "2026-12-04T14:31:28Z",
-      "headline": "Tesla UK Car Registrations Increase 37.5% in November 2026",
-      "source": "fiscal.ai",
-      "symbols": [
-        "TSLA"
-      ],
-      "url": "https://www.moomoo.com/news/post/1006700028/tesla-s-uk-car-registrations-surge-37-5-while-ford"
-    },
-    {
-      "created_at": "2026-12-04T13:01:27Z",
-      "headline": "JPMorgan Chase Analysts Update Price Target for Roche",
-      "source": "fiscal.ai",
-      "symbols": [
-        "JPM"
-      ],
-      "url": "https://www.finanzen.ch/nachrichten/aktien/analyse-jp-morgan-chase-co-bewertet-roche-aktie-mit-neutral-in-neuer-analyse-1036820731"
-    },
-    {
-      "created_at": "2026-12-04T12:32:04Z",
-      "headline": "Guggenheim Adjusts Price Target on Eli Lilly",
-      "source": "fiscal.ai",
-      "symbols": [
-        "LLY"
-      ],
-      "url": "https://www.marketscreener.com/news/guggenheim-adjusts-price-target-on-eli-lilly-to-1-553-from-1-284-ce7851d2da88f621"
     }
   ],
   "regime": "DEFENSIVE",
   "regime_score": -0.675676,
   "top_candidates": [
     {
-      "news_score": 0.111111,
+      "news_score": 0.066667,
       "price": 411.0,
-      "reason": "5d +2.7%; 20d +19.6%; vs SPY +20.4%; RSI 61; volume 0.7x; volatility 63.1%; news +0.11",
-      "relative_strength_20d": 0.203518,
-      "score": 0.509121,
+      "reason": "5d +2.7%; 20d +19.6%; vs SPY +20.3%; RSI 61; volume 0.7x; volatility 63.1%; news +0.07",
+      "relative_strength_20d": 0.20345,
+      "score": 0.502454,
       "symbol": "TSLA"
     },
     {
       "news_score": 0.0,
       "price": 336.64,
       "reason": "5d +3.8%; 20d +7.0%; vs SPY +7.7%; RSI 59; volume 0.9x; volatility 33.1%; news +0.00",
-      "relative_strength_20d": 0.076886,
-      "score": 0.460278,
+      "relative_strength_20d": 0.076817,
+      "score": 0.460175,
       "symbol": "GE"
     },
     {
       "news_score": 0.0,
       "price": 586.53,
       "reason": "5d +4.3%; 20d +6.0%; vs SPY +6.7%; RSI 55; volume 0.8x; volatility 53.8%; news +0.00",
-      "relative_strength_20d": 0.066956,
-      "score": 0.410569,
+      "relative_strength_20d": 0.066888,
+      "score": 0.410467,
       "symbol": "CAT"
     },
     {
       "news_score": 0.0,
       "price": 170.67,
-      "reason": "5d +3.1%; 20d +5.0%; vs SPY +5.8%; RSI 59; volume 1.2x; volatility 27.5%; news +0.00",
-      "relative_strength_20d": 0.057527,
-      "score": 0.408844,
+      "reason": "5d +3.1%; 20d +5.0%; vs SPY +5.7%; RSI 59; volume 1.2x; volatility 27.5%; news +0.00",
+      "relative_strength_20d": 0.057459,
+      "score": 0.408742,
       "symbol": "XLI"
     },
     {
       "news_score": 0.0,
       "price": 1105.4,
       "reason": "5d +0.7%; 20d +6.6%; vs SPY +7.3%; RSI 59; volume 1.1x; volatility 16.9%; news +0.00",
-      "relative_strength_20d": 0.073022,
-      "score": 0.324984,
+      "relative_strength_20d": 0.072953,
+      "score": 0.324899,
       "symbol": "COST"
     },
     {
       "news_score": 0.0,
       "price": 317.05,
       "reason": "5d +1.6%; 20d +8.8%; vs SPY +9.5%; RSI 45; volume 0.9x; volatility 80.7%; news +0.00",
-      "relative_strength_20d": 0.094929,
-      "score": 0.303914,
+      "relative_strength_20d": 0.094861,
+      "score": 0.303812,
       "symbol": "AVGO"
     },
     {
-      "news_score": 0.0,
+      "news_score": -0.166667,
       "price": 1423.51,
-      "reason": "5d +2.1%; 20d +4.2%; vs SPY +5.0%; RSI 48; volume 0.9x; volatility 29.0%; news +0.00",
-      "relative_strength_20d": 0.049584,
-      "score": 0.250961,
+      "reason": "5d +2.1%; 20d +4.2%; vs SPY +5.0%; RSI 48; volume 0.9x; volatility 29.0%; news -0.17",
+      "relative_strength_20d": 0.049516,
+      "score": 0.225866,
       "symbol": "LLY"
     },
     {
       "news_score": 0.0,
       "price": 285.22,
       "reason": "5d +3.8%; 20d +0.9%; vs SPY +1.6%; RSI 51; volume 0.7x; volatility 46.4%; news +0.00",
-      "relative_strength_20d": 0.016296,
-      "score": 0.195161,
+      "relative_strength_20d": 0.016228,
+      "score": 0.195059,
       "symbol": "GOOGL"
     },
     {
       "news_score": 0.0,
       "price": 44.39,
       "reason": "5d +1.5%; 20d +2.5%; vs SPY +3.2%; RSI 53; volume 0.9x; volatility 12.9%; news +0.00",
-      "relative_strength_20d": 0.031885,
-      "score": 0.176962,
+      "relative_strength_20d": 0.031817,
+      "score": 0.17686,
       "symbol": "XLU"
     },
     {
       "news_score": 0.0,
       "price": 62.9,
       "reason": "5d +2.0%; 20d +2.0%; vs SPY +2.7%; RSI 45; volume 0.7x; volatility 20.5%; news +0.00",
-      "relative_strength_20d": 0.0268,
-      "score": 0.123152,
+      "relative_strength_20d": 0.026731,
+      "score": 0.12305,
       "symbol": "XLE"
     }
   ],
