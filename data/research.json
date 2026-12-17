@@ -1,19 +1,100 @@
 {
-  "benchmark_above_20d_average": false,
+  "benchmark_above_20d_average": true,
   "benchmark_above_50d_average": false,
-  "benchmark_price": 716.89,
+  "benchmark_price": 719.07,
   "benchmark_symbol": "SPY",
-  "breadth_above_20d_average": 0.243243,
+  "breadth_above_20d_average": 0.324324,
   "data_feed": "iex",
   "data_source": "Alpaca Market Data",
-  "generated_at": "2026-12-17T18:09:51.280378+00:00",
-  "latest_market_timestamp": "2026-12-17T18:09:50.878172291Z",
-  "market_is_open": true,
-  "new_entries_allowed": false,
+  "generated_at": "2026-12-17T21:59:33.937417+00:00",
+  "latest_market_timestamp": "2026-12-17T21:49:57.986758116Z",
+  "market_is_open": false,
+  "new_entries_allowed": true,
   "news_articles_reviewed": 50,
-  "next_close": "2026-12-17T16:00:00-05:00",
+  "next_close": "2026-12-18T16:00:00-05:00",
   "next_open": "2026-12-18T09:30:00-05:00",
   "recent_news": [
+    {
+      "created_at": "2026-12-17T21:31:35Z",
+      "headline": "Visa Reports No Impact to Payments Data Following Third-Party Security Incident",
+      "source": "fiscal.ai",
+      "symbols": [
+        "V"
+      ],
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/cyberattacks-hit-financial-services-as-ai-driven-intrusions-climb/"
+    },
+    {
+      "created_at": "2026-12-17T20:01:22Z",
+      "headline": "J.P. Morgan Asset Management Releases 2026 Not-for-Profit Healthcare Investment Survey",
+      "source": "fiscal.ai",
+      "symbols": [
+        "JPM"
+      ],
+      "url": "https://www.morningstar.com/news/pr-newswire/20261217ny23349/jp-morgan-survey-underscores-not-for-profit-healthcare-investment-offices-alignment-of-portfolio-decisions-with-broader-financial-and-operational-priorities"
+    },
+    {
+      "created_at": "2026-12-17T19:01:52Z",
+      "headline": "Netflix and Other Streaming Services to Face Stricter UK Regulations",
+      "source": "fiscal.ai",
+      "symbols": [
+        "NFLX"
+      ],
+      "url": "https://www.systemtek.co.uk/2026/12/netflix-amazon-prime-video-and-disney-to-face-tougher-ofcom-rules-in-the-uk/?share=print&nb=1"
+    },
+    {
+      "created_at": "2026-12-17T19:01:45Z",
+      "headline": "Commerce Department Discloses Timeline of NVIDIA-Megaspeed Investigation",
+      "source": "fiscal.ai",
+      "symbols": [
+        "NVDA"
+      ],
+      "url": "https://www.moomoo.com/news/post/1007910223/the-two-months-that-could-shape-jensen-huang-s-future"
+    },
+    {
+      "created_at": "2026-12-17T19:01:42Z",
+      "headline": "John Newman Joins Board of Directors of First Responders Children's Foundation",
+      "source": "fiscal.ai",
+      "symbols": [
+        "CAT"
+      ],
+      "url": "https://www.prnewswire.com/news-releases/first-responders-childrens-foundation-announces-three-new-members-to-their-distinguished-national-board-of-directors-302970947.html"
+    },
+    {
+      "created_at": "2026-12-17T19:01:42Z",
+      "headline": "Apple Launches Self Service Repair Program in India",
+      "source": "fiscal.ai",
+      "symbols": [
+        "AAPL"
+      ],
+      "url": "https://appleosophy.com/wire/ytg44h8/"
+    },
+    {
+      "created_at": "2026-12-17T19:01:34Z",
+      "headline": "Microsoft Joins US Government Voluntary AI Safety Agreement",
+      "source": "fiscal.ai",
+      "symbols": [
+        "MSFT"
+      ],
+      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70411124-jetzt-sind-es-acht-microsoft-und-amazon-schliessen-sich-trumps-ki-sicherheitspakt-an-049.htm"
+    },
+    {
+      "created_at": "2026-12-17T19:01:34Z",
+      "headline": "Amazon Joins Voluntary AI Safety Agreement",
+      "source": "fiscal.ai",
+      "symbols": [
+        "AMZN"
+      ],
+      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70411124-jetzt-sind-es-acht-microsoft-und-amazon-schliessen-sich-trumps-ki-sicherheitspakt-an-049.htm"
+    },
+    {
+      "created_at": "2026-12-17T19:01:25Z",
+      "headline": "J.P. Morgan Asset Management Launches JPMorgan U.S. Analyst ETF (JUSE)",
+      "source": "fiscal.ai",
+      "symbols": [
+        "JPM"
+      ],
+      "url": "https://www.prnewswire.com/news-releases/jp-morgan-asset-management-launches-jpmorgan-us-analyst-etf-juse-on-nasdaq-302970142.html"
+    },
     {
       "created_at": "2026-12-17T16:01:41Z",
       "headline": "Meta to Implement Monthly AI Token Budgets for Employees",
@@ -112,171 +193,90 @@
         "CVX"
       ],
       "url": "https://www.businesswire.com/newsroom/industry/energy/oil-gas"
-    },
-    {
-      "created_at": "2026-12-17T14:31:31Z",
-      "headline": "Microsoft and Bosch Expand Collaboration on AI-Powered Vehicle Cockpit",
-      "source": "fiscal.ai",
-      "symbols": [
-        "MSFT"
-      ],
-      "url": "https://www.globenewswire.com/news-release/2026/12/17/3423431/0/en/from-voice-to-motion-bosch-and-microsoft-expand-collaboration-to-bring-ai-deeper-into-the-vehicle.html"
-    },
-    {
-      "created_at": "2026-12-17T13:02:24Z",
-      "headline": "Reported Theft of NVIDIA Chips from Foxconn Subsidiary in Taiwan",
-      "source": "fiscal.ai",
-      "symbols": [
-        "NVDA"
-      ],
-      "url": "https://www.marketscreener.com/news/nvidia-chips-reportedly-stolen-from-foxconn-unit-in-taiwan-ce7850ddd980f62d"
-    },
-    {
-      "created_at": "2026-12-17T13:02:10Z",
-      "headline": "Bank of America Cited in DOJ Debanking Investigation",
-      "source": "fiscal.ai",
-      "symbols": [
-        "BAC"
-      ],
-      "url": "https://www.marketscreener.com/news/jpmorgan-capital-one-bank-of-america-wells-fargo-td-bank-cited-in-doj-debanking-investigation-ce7850dcd08ff524"
-    },
-    {
-      "created_at": "2026-12-17T13:02:01Z",
-      "headline": "Deutsche Bank Lowers Price Target on UnitedHealth Group to $415",
-      "source": "fiscal.ai",
-      "symbols": [
-        "UNH"
-      ],
-      "url": "https://www.marketscreener.com/news/deutsche-bank-lowers-price-target-on-unitedhealth-group-to-415-from-438-keeps-hold-rating-ce7850ddd980f725"
-    },
-    {
-      "created_at": "2026-12-17T13:01:42Z",
-      "headline": "US Attorney Report Concludes Banks, Including JPMorgan Chase, Did Not Violate Federal Law in Debanking Investigations",
-      "source": "fiscal.ai",
-      "symbols": [
-        "JPM"
-      ],
-      "url": "https://www.moomoo.com/news/post/1007900664/jpmorgan-capital-one-bank-of-america-wells-fargo-td-bank"
-    },
-    {
-      "created_at": "2026-12-17T13:01:34Z",
-      "headline": "Tesla Cybercab Robotaxi Involved in Navigation Incident in Miami Beach",
-      "source": "fiscal.ai",
-      "symbols": [
-        "TSLA"
-      ],
-      "url": "https://www.finanzen.ch/nachrichten/aktien/tesla-aktie-trotzdem-gesucht-cybercab-robotaxi-verirrt-sich-auf-promenade-in-miami-beach-1036844774"
-    },
-    {
-      "created_at": "2026-12-17T12:31:58Z",
-      "headline": "Tesla Senior Vice President Sells $12 Million in Shares",
-      "source": "fiscal.ai",
-      "symbols": [
-        "TSLA"
-      ],
-      "url": "https://www.marketscreener.com/news/tesla-insider-sold-shares-worth-12-023-046-according-to-a-recent-sec-filing-ce7850dcd18ffe22"
-    },
-    {
-      "created_at": "2026-12-17T12:31:55Z",
-      "headline": "Reports of SpaceX-Broadcom AI Chip Partnership Denied",
-      "source": "fiscal.ai",
-      "symbols": [
-        "AVGO"
-      ],
-      "url": "https://www.marketscreener.com/news/spacex-developing-ai-chip-with-broadcom-ce7850dcd180f723"
-    },
-    {
-      "created_at": "2026-12-17T12:31:40Z",
-      "headline": "House Judiciary Committee Democrat Demands Briefing on NVIDIA Investigation",
-      "source": "fiscal.ai",
-      "symbols": [
-        "NVDA"
-      ],
-      "url": "https://michaelwest.com.au/top-democrat-probes-whether-doj-fbi-shielded-huang-aap/"
     }
   ],
-  "regime": "DEFENSIVE",
-  "regime_score": -0.854054,
+  "regime": "NEUTRAL",
+  "regime_score": -0.105405,
   "top_candidates": [
     {
-      "news_score": 0.0,
-      "price": 707.255,
-      "reason": "5d +9.0%; 20d +14.9%; vs SPY +16.7%; RSI 69; volume 0.7x; volatility 53.4%; news +0.00",
-      "relative_strength_20d": 0.166954,
-      "score": 0.65981,
-      "symbol": "META"
-    },
-    {
-      "news_score": 0.111111,
-      "price": 384.525,
-      "reason": "5d +19.2%; 20d +8.6%; vs SPY +10.4%; RSI 72; volume 0.9x; volatility 76.1%; news +0.11",
-      "relative_strength_20d": 0.104386,
-      "score": 0.597169,
+      "news_score": 0.166667,
+      "price": 384.8,
+      "reason": "5d +19.3%; 20d +8.7%; vs SPY +10.2%; RSI 71; volume 1.8x; volatility 77.6%; news +0.17",
+      "relative_strength_20d": 0.102178,
+      "score": 0.710017,
       "symbol": "AVGO"
     },
     {
       "news_score": 0.0,
-      "price": 664.44,
-      "reason": "5d +5.1%; 20d +0.7%; vs SPY +2.6%; RSI 52; volume 0.7x; volatility 43.7%; news +0.00",
-      "relative_strength_20d": 0.025786,
-      "score": 0.270724,
+      "price": 703.41,
+      "reason": "5d +8.4%; 20d +14.2%; vs SPY +15.8%; RSI 68; volume 1.1x; volatility 52.7%; news +0.00",
+      "relative_strength_20d": 0.157725,
+      "score": 0.709671,
+      "symbol": "META"
+    },
+    {
+      "news_score": 0.0,
+      "price": 663.645,
+      "reason": "5d +5.0%; 20d +0.6%; vs SPY +2.2%; RSI 52; volume 1.4x; volatility 44.2%; news +0.00",
+      "relative_strength_20d": 0.021596,
+      "score": 0.35949,
       "symbol": "QQQ"
     },
     {
       "news_score": 0.0,
-      "price": 111.015,
-      "reason": "5d +1.4%; 20d +5.1%; vs SPY +7.0%; RSI 55; volume 0.7x; volatility 28.1%; news +0.00",
-      "relative_strength_20d": 0.069781,
-      "score": 0.259472,
+      "price": 111.02,
+      "reason": "5d +1.4%; 20d +5.1%; vs SPY +6.7%; RSI 55; volume 1.4x; volatility 28.2%; news +0.00",
+      "relative_strength_20d": 0.066843,
+      "score": 0.339829,
       "symbol": "XLC"
     },
     {
       "news_score": 0.0,
-      "price": 564.455,
-      "reason": "5d +6.5%; 20d +1.0%; vs SPY +2.8%; RSI 48; volume 0.6x; volatility 55.2%; news +0.00",
-      "relative_strength_20d": 0.028197,
-      "score": 0.227262,
+      "price": 569.61,
+      "reason": "5d +7.5%; 20d +1.9%; vs SPY +3.4%; RSI 49; volume 1.0x; volatility 55.7%; news +0.00",
+      "relative_strength_20d": 0.034434,
+      "score": 0.31572,
       "symbol": "CAT"
     },
     {
       "news_score": 0.0,
-      "price": 164.52,
-      "reason": "5d +6.7%; 20d +0.5%; vs SPY +2.3%; RSI 53; volume 0.5x; volatility 57.0%; news +0.00",
-      "relative_strength_20d": 0.023105,
-      "score": 0.208669,
+      "price": 164.36,
+      "reason": "5d +6.6%; 20d +0.4%; vs SPY +1.9%; RSI 53; volume 0.9x; volatility 57.8%; news +0.00",
+      "relative_strength_20d": 0.019143,
+      "score": 0.254413,
       "symbol": "XLK"
     },
     {
       "news_score": 0.0,
-      "price": 44.145,
-      "reason": "5d +1.8%; 20d +1.2%; vs SPY +3.0%; RSI 58; volume 0.4x; volatility 14.2%; news +0.00",
-      "relative_strength_20d": 0.030206,
-      "score": 0.101875,
+      "price": 44.21,
+      "reason": "5d +1.9%; 20d +1.3%; vs SPY +2.9%; RSI 59; volume 0.8x; volatility 14.3%; news +0.00",
+      "relative_strength_20d": 0.028711,
+      "score": 0.16885,
       "symbol": "XLRE"
     },
     {
-      "news_score": 0.0,
-      "price": 259.71,
-      "reason": "5d +3.9%; 20d -3.0%; vs SPY -1.1%; RSI 52; volume 0.6x; volatility 37.9%; news +0.00",
-      "relative_strength_20d": -0.011299,
-      "score": 0.076369,
-      "symbol": "AMZN"
-    },
-    {
-      "news_score": 0.333333,
-      "price": 422.615,
-      "reason": "5d -1.8%; 20d +1.8%; vs SPY +3.6%; RSI 44; volume 0.9x; volatility 23.0%; news +0.33",
-      "relative_strength_20d": 0.036188,
-      "score": 0.016505,
+      "news_score": 0.166667,
+      "price": 423.915,
+      "reason": "5d -1.5%; 20d +2.1%; vs SPY +3.6%; RSI 45; volume 1.5x; volatility 23.2%; news +0.17",
+      "relative_strength_20d": 0.036334,
+      "score": 0.098906,
       "symbol": "V"
     },
     {
       "news_score": 0.0,
-      "price": 374.6,
-      "reason": "5d +7.7%; 20d -2.3%; vs SPY -0.5%; RSI 34; volume 0.4x; volatility 73.2%; news +0.00",
-      "relative_strength_20d": -0.005085,
-      "score": 0.008646,
-      "symbol": "TSLA"
+      "price": 258.81,
+      "reason": "5d +3.6%; 20d -3.3%; vs SPY -1.8%; RSI 51; volume 0.9x; volatility 37.7%; news +0.00",
+      "relative_strength_20d": -0.017647,
+      "score": 0.078275,
+      "symbol": "AMZN"
+    },
+    {
+      "news_score": 0.333333,
+      "price": 332.02,
+      "reason": "5d -0.9%; 20d +1.2%; vs SPY +2.8%; RSI 50; volume 1.0x; volatility 38.7%; news +0.33",
+      "relative_strength_20d": 0.027581,
+      "score": 0.071395,
+      "symbol": "GE"
     }
   ],
   "universe_size": 37
