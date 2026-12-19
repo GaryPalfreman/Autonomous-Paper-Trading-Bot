@@ -1,19 +1,64 @@
 {
   "benchmark_above_20d_average": true,
   "benchmark_above_50d_average": false,
-  "benchmark_price": 727.13,
+  "benchmark_price": 727.18,
   "benchmark_symbol": "SPY",
   "breadth_above_20d_average": 0.459459,
   "data_feed": "iex",
   "data_source": "Alpaca Market Data",
-  "generated_at": "2026-12-18T21:32:01.962020+00:00",
-  "latest_market_timestamp": "2026-12-18T21:32:01.725773082Z",
+  "generated_at": "2026-12-19T00:53:26.473918+00:00",
+  "latest_market_timestamp": "2026-12-18T21:58:00.500789663Z",
   "market_is_open": false,
   "new_entries_allowed": true,
   "news_articles_reviewed": 50,
   "next_close": "2026-12-21T16:00:00-05:00",
   "next_open": "2026-12-21T09:30:00-05:00",
   "recent_news": [
+    {
+      "created_at": "2026-12-19T00:02:07Z",
+      "headline": "NVIDIA Discloses Details Regarding Jensen Huang's CEO Reinstatement",
+      "source": "fiscal.ai",
+      "symbols": [
+        "NVDA"
+      ],
+      "url": "https://www.barchart.com/story/news/9356508/nvidia-shares-some-details-and-faces-more-questions-on-jensen-huang-s-reinstatement-as-ceo"
+    },
+    {
+      "created_at": "2026-12-19T00:01:37Z",
+      "headline": "Federal Judge Reduces Apple's Patent Damages Award to $2",
+      "source": "fiscal.ai",
+      "symbols": [
+        "AAPL"
+      ],
+      "url": "https://appleosophy.com/wire/gsvzpnq/"
+    },
+    {
+      "created_at": "2026-12-18T22:31:49Z",
+      "headline": "BofA Global Research Initiates Coverage on Cloudflare",
+      "source": "fiscal.ai",
+      "symbols": [
+        "BAC"
+      ],
+      "url": "https://www.moomoo.com/news/flash/1008057026/bank-of-america-global-research-initiates-cloudflare-with-buy-rating"
+    },
+    {
+      "created_at": "2026-12-18T22:31:48Z",
+      "headline": "Luigi Mangione Sentenced in Killing of UnitedHealthcare CEO",
+      "source": "fiscal.ai",
+      "symbols": [
+        "UNH"
+      ],
+      "url": "https://insurancenewsnet.com/oarticle/luigi-mangione-set-to-be-sentenced-on-federal-charges-in-killing-of-unitedhealthcare-ceo"
+    },
+    {
+      "created_at": "2026-12-18T22:31:33Z",
+      "headline": "Tesla Awarded $40 Million Texas Semiconductor Innovation Fund Grant",
+      "source": "fiscal.ai",
+      "symbols": [
+        "TSLA"
+      ],
+      "url": "https://world.einnews.com/pr_news/963619391/governor-abbott-announces-texas-semiconductor-innovation-fund-grant-to-tesla"
+    },
     {
       "created_at": "2026-12-18T20:01:56Z",
       "headline": "Hess Midstream to Rebrand as Rockcrest Infrastructure Following Chevron Acquisition",
@@ -148,51 +193,6 @@
         "NVDA"
       ],
       "url": "https://www.marketscreener.com/news/nvidia-asks-neoclouds-to-report-suspected-violations-of-us-export-controls-cnbc-reports-ce7850d2d88cf321"
-    },
-    {
-      "created_at": "2026-12-18T14:31:47Z",
-      "headline": "US Banks Face Heightened Cybersecurity Concerns Amid AI-Driven Threats",
-      "source": "fiscal.ai",
-      "symbols": [
-        "BAC"
-      ],
-      "url": "https://www.moomoo.com/news/post/1008030842/market-chatter-us-banks-suspect-china-other-state-actors-behind"
-    },
-    {
-      "created_at": "2026-12-18T14:31:43Z",
-      "headline": "Luigi Mangione Sentenced for Killing of UnitedHealthcare CEO Brian Thompson",
-      "source": "fiscal.ai",
-      "symbols": [
-        "UNH"
-      ],
-      "url": "https://wjno.iheart.com/content/2026-12-18-mangione-faces-sentencing-for-ceos-death/"
-    },
-    {
-      "created_at": "2026-12-18T13:01:27Z",
-      "headline": "Edison Scientific Collaborates with Eli Lilly",
-      "source": "fiscal.ai",
-      "symbols": [
-        "LLY"
-      ],
-      "url": "https://www.businesswire.com/newsroom/industry/health/pharmaceutical"
-    },
-    {
-      "created_at": "2026-12-18T13:01:22Z",
-      "headline": "Apple Inc. Legal Proceedings Regarding iOS 26 Leaks",
-      "source": "fiscal.ai",
-      "symbols": [
-        "AAPL"
-      ],
-      "url": "https://digitalmore.co/jon-prosser-delay-apple-ios-26-leak-lawsuit/"
-    },
-    {
-      "created_at": "2026-12-18T12:32:08Z",
-      "headline": "US Justice Department Seeks to Question Commerce Official in NVIDIA-China Probe",
-      "source": "fiscal.ai",
-      "symbols": [
-        "NVDA"
-      ],
-      "url": "https://www.marketscreener.com/news/us-justice-department-sought-to-question-senior-commerce-official-over-nvidia-china-probe-ce7850d2d98df02c"
     }
   ],
   "regime": "NEUTRAL",
@@ -200,17 +200,17 @@
   "top_candidates": [
     {
       "news_score": 0.0,
-      "price": 391.28,
-      "reason": "5d +11.6%; 20d +12.9%; vs SPY +11.0%; RSI 70; volume 1.3x; volatility 77.0%; news +0.00",
-      "relative_strength_20d": 0.11,
-      "score": 0.697979,
+      "price": 389.7,
+      "reason": "5d +11.2%; 20d +12.5%; vs SPY +10.5%; RSI 69; volume 1.3x; volatility 77.0%; news +0.00",
+      "relative_strength_20d": 0.10537,
+      "score": 0.695082,
       "symbol": "AVGO"
     },
     {
       "news_score": 0.111111,
       "price": 712.5,
       "reason": "5d +3.8%; 20d +19.6%; vs SPY +17.6%; RSI 67; volume 0.7x; volatility 50.7%; news +0.11",
-      "relative_strength_20d": 0.176421,
+      "relative_strength_20d": 0.176351,
       "score": 0.60711,
       "symbol": "META"
     },
@@ -218,64 +218,64 @@
       "news_score": 0.0,
       "price": 114.01,
       "reason": "5d +2.7%; 20d +11.0%; vs SPY +9.1%; RSI 58; volume 1.4x; volatility 27.0%; news +0.00",
-      "relative_strength_20d": 0.090606,
-      "score": 0.577303,
+      "relative_strength_20d": 0.090536,
+      "score": 0.577198,
       "symbol": "XLC"
     },
     {
       "news_score": 0.0,
-      "price": 677.365,
+      "price": 677.625,
       "reason": "5d +5.8%; 20d +5.0%; vs SPY +3.1%; RSI 53; volume 1.0x; volatility 43.6%; news +0.00",
-      "relative_strength_20d": 0.030935,
-      "score": 0.408754,
+      "relative_strength_20d": 0.031268,
+      "score": 0.410812,
       "symbol": "QQQ"
     },
     {
       "news_score": 0.0,
       "price": 571.76,
       "reason": "5d +7.9%; 20d +6.4%; vs SPY +4.5%; RSI 44; volume 0.6x; volatility 53.6%; news +0.00",
-      "relative_strength_20d": 0.045384,
-      "score": 0.355946,
+      "relative_strength_20d": 0.045313,
+      "score": 0.355841,
       "symbol": "CAT"
     },
     {
       "news_score": 0.0,
       "price": 168.3,
       "reason": "5d +7.9%; 20d +4.7%; vs SPY +2.8%; RSI 53; volume 0.7x; volatility 57.5%; news +0.00",
-      "relative_strength_20d": 0.028074,
-      "score": 0.332139,
+      "relative_strength_20d": 0.028004,
+      "score": 0.332034,
       "symbol": "XLK"
     },
     {
-      "news_score": 0.047619,
+      "news_score": 0.055556,
       "price": 264.68,
-      "reason": "5d +4.9%; 20d +2.9%; vs SPY +1.0%; RSI 52; volume 1.0x; volatility 35.6%; news +0.05",
-      "relative_strength_20d": 0.009794,
-      "score": 0.329734,
+      "reason": "5d +4.9%; 20d +2.9%; vs SPY +1.0%; RSI 52; volume 1.0x; volatility 35.6%; news +0.06",
+      "relative_strength_20d": 0.009724,
+      "score": 0.33082,
       "symbol": "AMZN"
     },
     {
       "news_score": 0.0,
       "price": 393.46,
       "reason": "5d +12.7%; 20d +5.1%; vs SPY +3.2%; RSI 38; volume 1.0x; volatility 74.3%; news +0.00",
-      "relative_strength_20d": 0.031595,
-      "score": 0.299329,
+      "relative_strength_20d": 0.031525,
+      "score": 0.299224,
       "symbol": "TSLA"
     },
     {
       "news_score": 0.0,
       "price": 282.69,
       "reason": "5d +5.2%; 20d +3.8%; vs SPY +1.9%; RSI 36; volume 0.7x; volatility 47.6%; news +0.00",
-      "relative_strength_20d": 0.01922,
-      "score": 0.26318,
+      "relative_strength_20d": 0.01915,
+      "score": 0.263075,
       "symbol": "GOOGL"
     },
     {
       "news_score": 0.0,
-      "price": 727.13,
+      "price": 727.18,
       "reason": "5d +3.4%; 20d +1.9%; vs SPY +0.0%; RSI 45; volume 1.4x; volatility 29.8%; news +0.00",
       "relative_strength_20d": 0.0,
-      "score": 0.25423,
+      "score": 0.254811,
       "symbol": "SPY"
     }
   ],
