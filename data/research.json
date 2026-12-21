@@ -1,282 +1,282 @@
 {
   "benchmark_above_20d_average": true,
   "benchmark_above_50d_average": false,
-  "benchmark_price": 727.18,
+  "benchmark_price": 731.93,
   "benchmark_symbol": "SPY",
-  "breadth_above_20d_average": 0.459459,
+  "breadth_above_20d_average": 0.540541,
   "data_feed": "iex",
   "data_source": "Alpaca Market Data",
-  "generated_at": "2026-12-19T00:53:26.473918+00:00",
-  "latest_market_timestamp": "2026-12-18T21:58:00.500789663Z",
+  "generated_at": "2026-12-21T21:23:35.659130+00:00",
+  "latest_market_timestamp": "2026-12-21T21:23:35.443486443Z",
   "market_is_open": false,
   "new_entries_allowed": true,
-  "news_articles_reviewed": 50,
-  "next_close": "2026-12-21T16:00:00-05:00",
-  "next_open": "2026-12-21T09:30:00-05:00",
+  "news_articles_reviewed": 36,
+  "next_close": "2026-12-22T16:00:00-05:00",
+  "next_open": "2026-12-22T09:30:00-05:00",
   "recent_news": [
     {
-      "created_at": "2026-12-19T00:02:07Z",
-      "headline": "NVIDIA Discloses Details Regarding Jensen Huang's CEO Reinstatement",
-      "source": "fiscal.ai",
-      "symbols": [
-        "NVDA"
-      ],
-      "url": "https://www.barchart.com/story/news/9356508/nvidia-shares-some-details-and-faces-more-questions-on-jensen-huang-s-reinstatement-as-ceo"
-    },
-    {
-      "created_at": "2026-12-19T00:01:37Z",
-      "headline": "Federal Judge Reduces Apple's Patent Damages Award to $2",
-      "source": "fiscal.ai",
-      "symbols": [
-        "AAPL"
-      ],
-      "url": "https://appleosophy.com/wire/gsvzpnq/"
-    },
-    {
-      "created_at": "2026-12-18T22:31:49Z",
-      "headline": "BofA Global Research Initiates Coverage on Cloudflare",
-      "source": "fiscal.ai",
-      "symbols": [
-        "BAC"
-      ],
-      "url": "https://www.moomoo.com/news/flash/1008057026/bank-of-america-global-research-initiates-cloudflare-with-buy-rating"
-    },
-    {
-      "created_at": "2026-12-18T22:31:48Z",
-      "headline": "Luigi Mangione Sentenced in Killing of UnitedHealthcare CEO",
-      "source": "fiscal.ai",
-      "symbols": [
-        "UNH"
-      ],
-      "url": "https://insurancenewsnet.com/oarticle/luigi-mangione-set-to-be-sentenced-on-federal-charges-in-killing-of-unitedhealthcare-ceo"
-    },
-    {
-      "created_at": "2026-12-18T22:31:33Z",
-      "headline": "Tesla Awarded $40 Million Texas Semiconductor Innovation Fund Grant",
-      "source": "fiscal.ai",
-      "symbols": [
-        "TSLA"
-      ],
-      "url": "https://world.einnews.com/pr_news/963619391/governor-abbott-announces-texas-semiconductor-innovation-fund-grant-to-tesla"
-    },
-    {
-      "created_at": "2026-12-18T20:01:56Z",
-      "headline": "Hess Midstream to Rebrand as Rockcrest Infrastructure Following Chevron Acquisition",
+      "created_at": "2026-12-21T20:01:42Z",
+      "headline": "Chevron Secures Contract Area 106 in Libya's Sirte Basin",
       "source": "fiscal.ai",
       "symbols": [
         "CVX"
       ],
-      "url": "https://www.marketscreener.com/news/hess-midstream-to-change-name-to-rockcrest-infrastructure-when-chevron-deal-closes-ce7850d2da8ff524"
+      "url": "https://africa.com/apo/libyas-highway-to-2-million-barrels-per-day-bpd-opens-new-frontiers-for-oil-and-gas-investment"
     },
     {
-      "created_at": "2026-12-18T20:01:31Z",
-      "headline": "BofA Securities Analysts Comment on Post-Quantum Cryptography Transition",
+      "created_at": "2026-12-21T20:01:33Z",
+      "headline": "Stifel Maintains Buy Rating and $765 Price Target for Meta Platforms",
+      "source": "fiscal.ai",
+      "symbols": [
+        "META"
+      ],
+      "url": "https://www.moomoo.com/news/post/1008190359/stifel-maintains-meta-platforms-metaus-with-buy-rating-maintains-target"
+    },
+    {
+      "created_at": "2026-12-21T20:01:32Z",
+      "headline": "Apple Expands AirPods Hearing Aid Support to Mexico",
+      "source": "fiscal.ai",
+      "symbols": [
+        "AAPL"
+      ],
+      "url": "https://appleosophy.com/2026/12/21/apple-expands-airpods-pro-hearing-aid-support-to-mexico/"
+    },
+    {
+      "created_at": "2026-12-21T19:02:11Z",
+      "headline": "BofA Global Research Issues 2027 Macroeconomic Outlook",
       "source": "fiscal.ai",
       "symbols": [
         "BAC"
       ],
-      "url": "https://www.manilatimes.net/2026/12/19/business/foreign-business/jp-morgan-eyes-post-quantum-encryption-mid-2027/2494515"
+      "url": "https://www.milanofinanza.it/news/l-allarme-di-bofa-sara-un-inverno-difficile-per-l-economia-italiana-e-la-francia-rischia-la-202612211545344801"
     },
     {
-      "created_at": "2026-12-18T20:01:21Z",
-      "headline": "Family of Late UnitedHealthcare CEO Brian Thompson Speaks at Sentencing Hearing",
+      "created_at": "2026-12-21T19:02:06Z",
+      "headline": "JPMorgan Chase Provides $559 Million Loan for Brooklyn Waterfront Project",
       "source": "fiscal.ai",
       "symbols": [
-        "UNH"
+        "JPM"
       ],
-      "url": "https://insurancenewsnet.com/oarticle/luigi-mangione-set-to-be-sentenced-on-federal-charges-in-killing-of-unitedhealthcare-ceo"
+      "url": "https://ch.marketscreener.com/boerse-nachrichten/jpmorgan-stellt-kredit-ueber-559-mio-usd-fuer-waterfront-projekt-in-brooklyn-bereit-ce7850d3db8df52c"
     },
     {
-      "created_at": "2026-12-18T20:01:19Z",
-      "headline": "Amazon Partners with Zipline for Drone Delivery",
-      "source": "fiscal.ai",
-      "symbols": [
-        "AMZN"
-      ],
-      "url": "https://www.retailtechinnovationhub.com/home/2026/12/18/zipline-gears-up-to-offer-drone-delivery-service-for-amazon-orders-in-america-during-2027"
-    },
-    {
-      "created_at": "2026-12-18T16:01:39Z",
-      "headline": "Mastercard to Serve as Title Sponsor for Disrupt Asia 2027",
-      "source": "fiscal.ai",
-      "symbols": [
-        "MA"
-      ],
-      "url": "https://www.newswire.lk/2026/12/18/disrupt-asia-returns-to-colombo-in-march-2027-targets-100-investors/"
-    },
-    {
-      "created_at": "2026-12-18T16:01:26Z",
-      "headline": "Microsoft Identified as Key Contributor to Cloud-Native Application Protection Platform Market Growth",
-      "source": "fiscal.ai",
-      "symbols": [
-        "MSFT"
-      ],
-      "url": "https://www.prnewswire.com/news-releases/ai-systems-security-set-to-boom-as-enterprise-ai-agents-go-mainstream-according-to-delloro-group-302971388.html"
-    },
-    {
-      "created_at": "2026-12-18T16:01:17Z",
-      "headline": "Amazon MGM Studios and IO Interactive Announce Sequel to 007 First Light",
-      "source": "fiscal.ai",
-      "symbols": [
-        "AMZN"
-      ],
-      "url": "https://www.cgmagonline.com/news/007-first-light-sequel-game-io-amazon/"
-    },
-    {
-      "created_at": "2026-12-18T14:32:44Z",
-      "headline": "BMO Capital Adjusts Mastercard Price Target to $740 From $702",
-      "source": "fiscal.ai",
-      "symbols": [
-        "MA"
-      ],
-      "url": "https://www.marketscreener.com/news/bmo-capital-adjusts-mastercard-price-target-to-740-from-702-ce7850d2d980fe20"
-    },
-    {
-      "created_at": "2026-12-18T14:32:35Z",
-      "headline": "Costco Taiwan Indicates Potential Price Adjustments Amid Rising Costs",
-      "source": "fiscal.ai",
-      "symbols": [
-        "COST"
-      ],
-      "url": "https://news.pchome.com.tw/cat/finance"
-    },
-    {
-      "created_at": "2026-12-18T14:32:34Z",
-      "headline": "Bernstein Adjusts Caterpillar Price Target to $575 From $664",
-      "source": "fiscal.ai",
-      "symbols": [
-        "CAT"
-      ],
-      "url": "https://www.marketscreener.com/news/bernstein-adjusts-caterpillar-price-target-to-575-from-664-ce7850d2d981fe25"
-    },
-    {
-      "created_at": "2026-12-18T14:32:09Z",
-      "headline": "Mizuho Securities Upgrades Exxon Mobil to Outperform",
+      "created_at": "2026-12-21T19:01:49Z",
+      "headline": "ExxonMobil and partners win Brazilian oil cargo auction",
       "source": "fiscal.ai",
       "symbols": [
         "XOM"
       ],
-      "url": "https://www.marketscreener.com/news/mizuho-securities-upgrades-exxon-mobil-to-outperform-from-neutral-192-price-target-ce7850d2d88aff27"
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-21122026/"
     },
     {
-      "created_at": "2026-12-18T14:32:03Z",
-      "headline": "Tesla Cybercab Involved in Road Barrier Collision",
+      "created_at": "2026-12-21T19:01:40Z",
+      "headline": "Amazon Reaches $8.25 Million Settlement in D.C. Prime Delivery Lawsuit",
+      "source": "fiscal.ai",
+      "symbols": [
+        "AMZN"
+      ],
+      "url": "https://www.classaction.org/news/amazon-prime-settlement-8.25m-deal-ends-lawsuit-over-alleged-delivery-exclusions-in-washington-d.c"
+    },
+    {
+      "created_at": "2026-12-21T19:01:40Z",
+      "headline": "NLRB Complaint Alleges Amazon is Joint Employer of Delivery Drivers",
+      "source": "fiscal.ai",
+      "symbols": [
+        "AMZN"
+      ],
+      "url": "https://www.morningstar.com/news/pr-newswire/20261221ph24980/nlrb-amazon-is-employer-of-dsp-drivers-must-bargain-with-teamsters-union"
+    },
+    {
+      "created_at": "2026-12-21T16:03:18Z",
+      "headline": "Meta Expands Instagram Affiliate and WhatsApp Payment Initiatives in India",
+      "source": "fiscal.ai",
+      "symbols": [
+        "META"
+      ],
+      "url": "https://www.pymnts.com/big-tech/2026/google-meta-and-apple-compete-to-shape-what-consumers-buy/"
+    },
+    {
+      "created_at": "2026-12-21T16:02:21Z",
+      "headline": "Tesla Receives Swiss Regulatory Approval for Assisted Driving System",
       "source": "fiscal.ai",
       "symbols": [
         "TSLA"
       ],
-      "url": "https://www.moomoo.com/hans/news/post/1008042806/tesla-cybercab-crash-is-a-trillion-dollar-issue-barronscom"
+      "url": "https://www.finanzen.ch/nachrichten/aktien/tesla-aktie-gefragt-werksleiter-kuendigt-tausende-neue-jobs-in-gruenheide-an-schweizer-zulassung-fuer-fahrassistenten-1036848207"
     },
     {
-      "created_at": "2026-12-18T14:32:03Z",
-      "headline": "Seaport Global Securities Adjusts Tesla Price Target",
+      "created_at": "2026-12-21T16:01:41Z",
+      "headline": "Bank of America Institute Releases 2026 Year in Review",
       "source": "fiscal.ai",
       "symbols": [
-        "TSLA"
+        "BAC"
       ],
-      "url": "https://www.marketscreener.com/news/seaport-global-securities-adjusts-tesla-price-target-to-483-from-475-ce7850d2d980ff2d"
+      "url": "https://tickernews.co/mid-sized-businesses-see-biggest-lift-as-profits-grow-in-november/"
     },
     {
-      "created_at": "2026-12-18T14:32:00Z",
-      "headline": "Eli Lilly to Begin Foundayo Launch in Europe",
+      "created_at": "2026-12-21T16:01:36Z",
+      "headline": "GROWNSY Expands Baby-Care Lineup to Walmart Stores",
       "source": "fiscal.ai",
       "symbols": [
-        "LLY"
+        "WMT"
       ],
-      "url": "https://www.marketscreener.com/news/eli-lilly-to-begin-foundayo-launch-in-europe-this-month-ce7850d2d98bf12d"
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425182/0/en/grownsy-debuts-three-walmart-exclusive-feeding-products-to-walmart-with-bottle-washer-in-813-stores.html"
     },
     {
-      "created_at": "2026-12-18T14:31:48Z",
-      "headline": "NVIDIA Implements New Export Control Reporting Requirements for Cloud Providers",
+      "created_at": "2026-12-21T16:01:36Z",
+      "headline": "FCL-X Fire & Safety Inc. Expands Online Distribution to Walmart Marketplace",
+      "source": "fiscal.ai",
+      "symbols": [
+        "WMT"
+      ],
+      "url": "https://www.prnewswire.com/news-releases/fcl-x-fire--safety-now-selling-its-proprietary-lithium-ion-battery-fire-extinguisher-line-on-walmart-marketplace-302972750.html"
+    },
+    {
+      "created_at": "2026-12-21T16:01:34Z",
+      "headline": "Visa and PriceSmart Renew Strategic Alliance in Latin America and the Caribbean",
+      "source": "fiscal.ai",
+      "symbols": [
+        "V"
+      ],
+      "url": "https://www.prnewswire.com/news-releases/pricesmart-and-visa-renew-their-strategic-alliance-in-latin-america-and-the-caribbean-302972392.html"
+    },
+    {
+      "created_at": "2026-12-21T14:31:38Z",
+      "headline": "Instinct Partners with Amazon for AI Product Recommendations",
+      "source": "fiscal.ai",
+      "symbols": [
+        "AMZN"
+      ],
+      "url": "https://www.techflowpost.com/en-US/newsletter/150714/instinct-partners-with-amazon-to-include-products-in-ai-recommendations"
+    },
+    {
+      "created_at": "2026-12-21T14:31:36Z",
+      "headline": "Meta Joins SAIL Collaborative AI Licensing Framework",
+      "source": "fiscal.ai",
+      "symbols": [
+        "META"
+      ],
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425177/0/en/sail-announces-expansion-of-leadership-and-membership-with-three-leading-global-technology-companies.html"
+    },
+    {
+      "created_at": "2026-12-21T14:31:35Z",
+      "headline": "Aqua Sola to Launch in Select Costco Ontario Warehouses",
+      "source": "fiscal.ai",
+      "symbols": [
+        "COST"
+      ],
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425108/0/en/a-little-sunshine-on-the-darkest-day-of-the-year-united-craft-launches-canada-s-first-vitamin-d-sparkling-water-with-1-000-iu-of-vitamin-d.html"
+    },
+    {
+      "created_at": "2026-12-21T14:31:34Z",
+      "headline": "MoonPay Launches Stablecoin-Powered Card Program Using Visa Network",
+      "source": "fiscal.ai",
+      "symbols": [
+        "V"
+      ],
+      "url": "https://www.prnewswire.com/news-releases/moonpay-launches-moonpay-cards-adding-stablecoin-card-programs-to-its-full-payments-stack-302972253.html"
+    },
+    {
+      "created_at": "2026-12-21T14:31:33Z",
+      "headline": "SellCord Announces Partnership with Vibe.co for Walmart Connect CTV Advertising",
+      "source": "fiscal.ai",
+      "symbols": [
+        "WMT"
+      ],
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425087/0/en/sellcord-partners-with-vibe-co-to-bring-connected-tv-advertising-to-walmart-brands-of-all-sizes.html"
+    },
+    {
+      "created_at": "2026-12-21T13:03:27Z",
+      "headline": "NVIDIA Tightens Partner Vetting Following Reports of Indirect Sales to China",
       "source": "fiscal.ai",
       "symbols": [
         "NVDA"
       ],
-      "url": "https://www.marketscreener.com/news/nvidia-asks-neoclouds-to-report-suspected-violations-of-us-export-controls-cnbc-reports-ce7850d2d88cf321"
+      "url": "https://finimize.com/content/wsj-says-nvidias-southeast-asia-sales-raised-china-questions"
     }
   ],
   "regime": "NEUTRAL",
-  "regime_score": -0.024324,
+  "regime_score": 0.024324,
   "top_candidates": [
     {
       "news_score": 0.0,
-      "price": 389.7,
-      "reason": "5d +11.2%; 20d +12.5%; vs SPY +10.5%; RSI 69; volume 1.3x; volatility 77.0%; news +0.00",
-      "relative_strength_20d": 0.10537,
-      "score": 0.695082,
-      "symbol": "AVGO"
+      "price": 115.235,
+      "reason": "5d +6.2%; 20d +15.6%; vs SPY +9.3%; RSI 62; volume 1.4x; volatility 24.4%; news +0.00",
+      "relative_strength_20d": 0.09253,
+      "score": 0.732901,
+      "symbol": "XLC"
     },
     {
       "news_score": 0.111111,
-      "price": 712.5,
-      "reason": "5d +3.8%; 20d +19.6%; vs SPY +17.6%; RSI 67; volume 0.7x; volatility 50.7%; news +0.11",
-      "relative_strength_20d": 0.176351,
-      "score": 0.60711,
+      "price": 722.375,
+      "reason": "5d +9.6%; 20d +28.8%; vs SPY +22.5%; RSI 69; volume 1.0x; volatility 43.7%; news +0.11",
+      "relative_strength_20d": 0.22492,
+      "score": 0.728058,
       "symbol": "META"
     },
     {
       "news_score": 0.0,
-      "price": 114.01,
-      "reason": "5d +2.7%; 20d +11.0%; vs SPY +9.1%; RSI 58; volume 1.4x; volatility 27.0%; news +0.00",
-      "relative_strength_20d": 0.090536,
-      "score": 0.577198,
-      "symbol": "XLC"
+      "price": 398.89,
+      "reason": "5d +14.8%; 20d +31.4%; vs SPY +25.0%; RSI 72; volume 0.7x; volatility 60.0%; news +0.00",
+      "relative_strength_20d": 0.250349,
+      "score": 0.657327,
+      "symbol": "AVGO"
     },
     {
       "news_score": 0.0,
-      "price": 677.625,
-      "reason": "5d +5.8%; 20d +5.0%; vs SPY +3.1%; RSI 53; volume 1.0x; volatility 43.6%; news +0.00",
-      "relative_strength_20d": 0.031268,
-      "score": 0.410812,
-      "symbol": "QQQ"
-    },
-    {
-      "news_score": 0.0,
-      "price": 571.76,
-      "reason": "5d +7.9%; 20d +6.4%; vs SPY +4.5%; RSI 44; volume 0.6x; volatility 53.6%; news +0.00",
-      "relative_strength_20d": 0.045313,
-      "score": 0.355841,
+      "price": 581.475,
+      "reason": "5d +9.2%; 20d +13.9%; vs SPY +7.6%; RSI 49; volume 0.8x; volatility 49.9%; news +0.00",
+      "relative_strength_20d": 0.075992,
+      "score": 0.571102,
       "symbol": "CAT"
     },
     {
       "news_score": 0.0,
-      "price": 168.3,
-      "reason": "5d +7.9%; 20d +4.7%; vs SPY +2.8%; RSI 53; volume 0.7x; volatility 57.5%; news +0.00",
-      "relative_strength_20d": 0.028004,
-      "score": 0.332034,
+      "price": 168.52,
+      "reason": "5d +10.2%; 20d +13.2%; vs SPY +6.9%; RSI 55; volume 0.7x; volatility 50.3%; news +0.00",
+      "relative_strength_20d": 0.068594,
+      "score": 0.568723,
       "symbol": "XLK"
     },
     {
-      "news_score": 0.055556,
-      "price": 264.68,
-      "reason": "5d +4.9%; 20d +2.9%; vs SPY +1.0%; RSI 52; volume 1.0x; volatility 35.6%; news +0.06",
-      "relative_strength_20d": 0.009724,
-      "score": 0.33082,
-      "symbol": "AMZN"
+      "news_score": 0.0,
+      "price": 677.92,
+      "reason": "5d +7.5%; 20d +11.4%; vs SPY +5.1%; RSI 55; volume 0.8x; volatility 38.0%; news +0.00",
+      "relative_strength_20d": 0.050564,
+      "score": 0.556222,
+      "symbol": "QQQ"
     },
     {
       "news_score": 0.0,
-      "price": 393.46,
-      "reason": "5d +12.7%; 20d +5.1%; vs SPY +3.2%; RSI 38; volume 1.0x; volatility 74.3%; news +0.00",
-      "relative_strength_20d": 0.031525,
-      "score": 0.299224,
+      "price": 63.06,
+      "reason": "5d +6.2%; 20d +11.1%; vs SPY +4.8%; RSI 60; volume 0.7x; volatility 30.3%; news +0.00",
+      "relative_strength_20d": 0.047822,
+      "score": 0.543121,
+      "symbol": "NFLX"
+    },
+    {
+      "news_score": 0.0,
+      "price": 349.38,
+      "reason": "5d +3.2%; 20d +12.8%; vs SPY +6.5%; RSI 56; volume 1.0x; volatility 36.9%; news +0.00",
+      "relative_strength_20d": 0.064879,
+      "score": 0.525946,
+      "symbol": "GE"
+    },
+    {
+      "news_score": 0.166667,
+      "price": 391.455,
+      "reason": "5d +8.0%; 20d +13.1%; vs SPY +6.7%; RSI 37; volume 0.9x; volatility 68.3%; news +0.17",
+      "relative_strength_20d": 0.067449,
+      "score": 0.517817,
       "symbol": "TSLA"
     },
     {
       "news_score": 0.0,
-      "price": 282.69,
-      "reason": "5d +5.2%; 20d +3.8%; vs SPY +1.9%; RSI 36; volume 0.7x; volatility 47.6%; news +0.00",
-      "relative_strength_20d": 0.01915,
-      "score": 0.263075,
+      "price": 289.985,
+      "reason": "5d +8.8%; 20d +9.3%; vs SPY +2.9%; RSI 49; volume 1.2x; volatility 47.2%; news +0.00",
+      "relative_strength_20d": 0.02938,
+      "score": 0.505378,
       "symbol": "GOOGL"
-    },
-    {
-      "news_score": 0.0,
-      "price": 727.18,
-      "reason": "5d +3.4%; 20d +1.9%; vs SPY +0.0%; RSI 45; volume 1.4x; volatility 29.8%; news +0.00",
-      "relative_strength_20d": 0.0,
-      "score": 0.254811,
-      "symbol": "SPY"
     }
   ],
   "universe_size": 37

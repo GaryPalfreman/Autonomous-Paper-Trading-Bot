@@ -7,8 +7,8 @@
     "AVGO": {
       "average_price": 389.13446999999996,
       "entry_reason": "Risk-sized 10.3% position with approximately 1.0% portfolio risk; 5d +11.0%; 20d +12.2%; vs SPY +10.6%; RSI 69; volume 0.7x; volatility 77.0%; news +0.00",
-      "highest_price": 391.28,
-      "last_price": 389.7,
+      "highest_price": 398.89,
+      "last_price": 398.89,
       "opened_at": "2026-12-18T17:57:07.171079+00:00",
       "quantity": 0.25203097739038516,
       "symbol": "AVGO"
@@ -16,8 +16,8 @@
     "META": {
       "average_price": 714.9122775000001,
       "entry_reason": "Risk-sized 15.7% position with approximately 1.0% portfolio risk; 5d +4.1%; 20d +19.9%; vs SPY +18.2%; RSI 68; volume 0.4x; volatility 50.7%; news +0.11",
-      "highest_price": 714.5550000000001,
-      "last_price": 712.5,
+      "highest_price": 722.375,
+      "last_price": 722.375,
       "opened_at": "2026-12-18T17:57:07.171165+00:00",
       "quantity": 0.20837982956165915,
       "symbol": "META"
@@ -25,5 +25,5 @@
   },
   "realized_pnl": -48.71659260042337,
   "starting_cash": 1000.0,
-  "updated_at": "2026-12-19T00:53:26.475096+00:00"
+  "updated_at": "2026-12-21T21:23:35.660816+00:00"
 }
