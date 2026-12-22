@@ -1,282 +1,282 @@
 {
   "benchmark_above_20d_average": true,
   "benchmark_above_50d_average": false,
-  "benchmark_price": 731.93,
+  "benchmark_price": 727.55,
   "benchmark_symbol": "SPY",
   "breadth_above_20d_average": 0.540541,
   "data_feed": "iex",
   "data_source": "Alpaca Market Data",
-  "generated_at": "2026-12-22T02:46:58.301602+00:00",
-  "latest_market_timestamp": "2026-12-21T21:58:00.907118131Z",
-  "market_is_open": false,
+  "generated_at": "2026-12-22T19:45:35.659070+00:00",
+  "latest_market_timestamp": "2026-12-22T19:45:35.475998436Z",
+  "market_is_open": true,
   "new_entries_allowed": true,
   "news_articles_reviewed": 50,
   "next_close": "2026-12-22T16:00:00-05:00",
-  "next_open": "2026-12-22T09:30:00-05:00",
+  "next_open": "2026-12-23T09:30:00-05:00",
   "recent_news": [
     {
-      "created_at": "2026-12-22T01:01:33Z",
-      "headline": "Apple Siri Settlement Claims Open for iPhone Owners",
-      "source": "fiscal.ai",
-      "symbols": [
-        "AAPL"
-      ],
-      "url": "https://www.finanznachrichten.de/nachrichten-aktien/apple-inc.htm"
-    },
-    {
-      "created_at": "2026-12-22T01:01:33Z",
-      "headline": "Apple Releases macOS Security Updates",
-      "source": "fiscal.ai",
-      "symbols": [
-        "AAPL"
-      ],
-      "url": "https://appleosophy.com/2026/12/21/apple-rolls-out-macos-27-3-1-macos-26-7-5-macos-15-8-5-and-more/"
-    },
-    {
-      "created_at": "2026-12-22T01:01:30Z",
-      "headline": "Tesla Expands FSD (Supervised) Availability to 25 Countries",
-      "source": "fiscal.ai",
-      "symbols": [
-        "TSLA"
-      ],
-      "url": "https://www.basenor.com/blogs/news/tesla-fsd-supervised-now-live-in-25-countries-across-5-continents"
-    },
-    {
-      "created_at": "2026-12-22T01:01:27Z",
-      "headline": "Kreate Launches New Storage Products for The Home Depot's HDX and Husky Brands",
-      "source": "fiscal.ai",
-      "symbols": [
-        "HD"
-      ],
-      "url": "https://www.prnewswire.com/news-releases/kreate-debuts-new-storage-products-for-winter-2026-302973124.html"
-    },
-    {
-      "created_at": "2026-12-22T00:01:43Z",
-      "headline": "Federal Reserve Informs Bank of America and JPMorgan Chase of Unchanged Capital Requirements for 2027",
+      "created_at": "2026-12-22T19:01:50Z",
+      "headline": "Bank of America CEO Brian Moynihan Discusses Congressional Outlook for Banking",
       "source": "fiscal.ai",
       "symbols": [
         "BAC"
       ],
-      "url": "https://www.marketscreener.com/news/bank-of-america-jpmorgan-capital-requirements-left-unchanged-ahead-of-new-rule-ce7850d3dd8df52d"
+      "url": "https://www.marketscreener.com/news/bofa-s-moynihan-expects-congress-to-focus-more-on-banks-ce7959dad981f22d"
     },
     {
-      "created_at": "2026-12-22T00:01:43Z",
-      "headline": "NVIDIA Faces Ongoing Securities Litigation and Investigations Regarding Payment Terms",
+      "created_at": "2026-12-22T19:01:50Z",
+      "headline": "Bank of America Corporation Discloses Change in Holding of Workspace Group PLC",
       "source": "fiscal.ai",
       "symbols": [
-        "NVDA"
+        "BAC"
       ],
-      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425622/32716/en/nvda-alert-hagens-berman-updates-nvidia-corporation-nasdaq-nvda-investors-on-new-reporting-regarding-extended-payment-terms-amid-securities-class-action-and-regulatory-scrutiny.html"
+      "url": "https://www.investegate.co.uk/announcement/rns/workspace-group--wkp/holding-s-in-company/9939485"
     },
     {
-      "created_at": "2026-12-22T00:01:33Z",
-      "headline": "Meta Accelerates Transition to Post-Quantum Cryptography",
+      "created_at": "2026-12-22T19:01:48Z",
+      "headline": "Securities Class Action Lawsuit Filed Against Caterpillar Inc.",
       "source": "fiscal.ai",
       "symbols": [
-        "META"
+        "CAT"
       ],
-      "url": "https://interestingengineering.com/ai-robotics/meta-post-quantum-cryptography-2027-deadline"
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3426294/10782/en/gainey-mckenna-egleston-announces-a-class-action-lawsuit-has-been-filed-against-caterpillar-inc-cat.html"
     },
     {
-      "created_at": "2026-12-21T22:31:51Z",
-      "headline": "JPMorgan to Open Blockchain Payment Platform to Japanese Banks",
-      "source": "fiscal.ai",
-      "symbols": [
-        "JPM"
-      ],
-      "url": "https://www.moomoo.com/stock/JPM-US?chain_id=Name1K9-3FXPhg.1liitpg&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FV-US%2Fcommunity%22%7D"
-    },
-    {
-      "created_at": "2026-12-21T22:31:37Z",
-      "headline": "Meta Announces First Canadian Data Center in Alberta",
-      "source": "fiscal.ai",
-      "symbols": [
-        "META"
-      ],
-      "url": "https://energynow.com/2026/07/meta-to-build-c13-billion-alberta-data-center-its-first-in-canada/"
-    },
-    {
-      "created_at": "2026-12-21T22:31:35Z",
-      "headline": "Tesla Plans Significant Workforce Expansion at Gr\u00fcnheide Facility",
-      "source": "fiscal.ai",
-      "symbols": [
-        "TSLA"
-      ],
-      "url": "https://www.finanzen.ch/nachrichten/aktien/tesla-aktie-gefragt-werksleiter-kuendigt-tausende-neue-jobs-in-gruenheide-an-schweizer-zulassung-fuer-fahrassistenten-1036848207"
-    },
-    {
-      "created_at": "2026-12-21T22:31:34Z",
-      "headline": "NVIDIA CEO Jensen Huang Issues Year-End Letter Addressing Controversies and Future Projects",
-      "source": "fiscal.ai",
-      "symbols": [
-        "NVDA"
-      ],
-      "url": "https://www.moomoo.com/news/post/1008212610/jensen-huang-s-year-end-letter-nvidia-to-expand-from"
-    },
-    {
-      "created_at": "2026-12-21T22:31:25Z",
-      "headline": "Gourmia XL 13-in-1 French Door Countertop Oven Launches at Costco",
+      "created_at": "2026-12-22T19:01:37Z",
+      "headline": "Lucas Oil Launches Enhanced Fuel Treatment at Costco",
       "source": "fiscal.ai",
       "symbols": [
         "COST"
       ],
-      "url": "https://www.prnewswire.com/news-releases/gourmia-pairs-holiday-gifting-with-everyday-family-meal-prep-in-its-costco-xl-french-door-oven-302971994.html"
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3426103/0/en/lucas-oil-products-joins-costco-brand-portfolio.html"
     },
     {
-      "created_at": "2026-12-21T21:31:46Z",
-      "headline": "GE Aerospace Initiates GE9X Engine Redesign Following Testing Setback",
+      "created_at": "2026-12-22T19:01:28Z",
+      "headline": "Microsoft Reports Ongoing Xbox Live Outage",
       "source": "fiscal.ai",
       "symbols": [
-        "GE"
+        "MSFT"
       ],
-      "url": "https://www.moomoo.com/hans/news/post/1008205683/boeing-says-777-9-flight-testing-continues-as-ge-aerospace"
+      "url": "https://www.marketscreener.com/news/microsoft-says-xbox-outage-taking-longer-than-expected-to-resolve-ce7959dad98ff426"
     },
     {
-      "created_at": "2026-12-21T21:31:42Z",
-      "headline": "UnitedHealth Group Announces Earnings Release Date for Fourth Quarter and Full Year 2026",
-      "source": "fiscal.ai",
-      "symbols": [
-        "UNH"
-      ],
-      "url": "https://www.businesswire.com/newsroom/industry/professional-services/insurance"
-    },
-    {
-      "created_at": "2026-12-21T20:01:42Z",
-      "headline": "Chevron Secures Contract Area 106 in Libya's Sirte Basin",
-      "source": "fiscal.ai",
-      "symbols": [
-        "CVX"
-      ],
-      "url": "https://africa.com/apo/libyas-highway-to-2-million-barrels-per-day-bpd-opens-new-frontiers-for-oil-and-gas-investment"
-    },
-    {
-      "created_at": "2026-12-21T20:01:33Z",
-      "headline": "Stifel Maintains Buy Rating and $765 Price Target for Meta Platforms",
-      "source": "fiscal.ai",
-      "symbols": [
-        "META"
-      ],
-      "url": "https://www.moomoo.com/news/post/1008190359/stifel-maintains-meta-platforms-metaus-with-buy-rating-maintains-target"
-    },
-    {
-      "created_at": "2026-12-21T20:01:32Z",
-      "headline": "Apple Expands AirPods Hearing Aid Support to Mexico",
+      "created_at": "2026-12-22T19:01:25Z",
+      "headline": "Apple Releases Security Updates for iOS and iPadOS",
       "source": "fiscal.ai",
       "symbols": [
         "AAPL"
       ],
-      "url": "https://appleosophy.com/2026/12/21/apple-expands-airpods-pro-hearing-aid-support-to-mexico/"
+      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70449287-angriffe-auf-iphones-apple-schliesst-mit-ios-27-3-1-eine-bereits-ausgenutzte-luecke-397.htm"
     },
     {
-      "created_at": "2026-12-21T19:02:11Z",
-      "headline": "BofA Global Research Issues 2027 Macroeconomic Outlook",
+      "created_at": "2026-12-22T19:01:25Z",
+      "headline": "Mastercard SpendingPulse Reports 5.7% Growth in U.S. Holiday Retail Sales",
       "source": "fiscal.ai",
       "symbols": [
-        "BAC"
+        "MA"
       ],
-      "url": "https://www.milanofinanza.it/news/l-allarme-di-bofa-sara-un-inverno-difficile-per-l-economia-italiana-e-la-francia-rischia-la-202612211545344801"
+      "url": "https://www.barchart.com/press-releases/9393979/mastercard-spendingpulse-u-s-holiday-retail-sales-rise-5-7-fueled-by-strong-tech-spending"
     },
     {
-      "created_at": "2026-12-21T19:02:06Z",
-      "headline": "JPMorgan Chase Provides $559 Million Loan for Brooklyn Waterfront Project",
+      "created_at": "2026-12-22T19:01:25Z",
+      "headline": "J.P. Morgan Asset Management Announces Estimated December 2026 Cash Distributions for JPMorgan ETFs",
       "source": "fiscal.ai",
       "symbols": [
         "JPM"
       ],
-      "url": "https://ch.marketscreener.com/boerse-nachrichten/jpmorgan-stellt-kredit-ueber-559-mio-usd-fuer-waterfront-projekt-in-brooklyn-bereit-ce7850d3db8df52c"
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3426346/0/en/jpmorgan-announces-estimated-cash-distributions-for-the-jpmorgan-etfs.html"
     },
     {
-      "created_at": "2026-12-21T19:01:49Z",
-      "headline": "ExxonMobil and partners win Brazilian oil cargo auction",
+      "created_at": "2026-12-22T16:01:41Z",
+      "headline": "Roth Capital Partners Maintains Sell Rating on Costco Wholesale",
       "source": "fiscal.ai",
       "symbols": [
-        "XOM"
+        "COST"
       ],
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-21122026/"
+      "url": "https://www.cantechletter.com/2026/12/costco-is-a-bad-investment-right-now-analyst-says/"
+    },
+    {
+      "created_at": "2026-12-22T16:01:30Z",
+      "headline": "CEO Jensen Huang Confirms Succession Plan for NVIDIA",
+      "source": "fiscal.ai",
+      "symbols": [
+        "NVDA"
+      ],
+      "url": "https://www.moomoo.com/news/post/1008313114/jensen-huang-says-nvidia-now-has-succession-plan-bloomberg-reports"
+    },
+    {
+      "created_at": "2026-12-22T16:01:24Z",
+      "headline": "FP Markets Extends Trading Hours for Tesla Share CFDs",
+      "source": "fiscal.ai",
+      "symbols": [
+        "TSLA"
+      ],
+      "url": "https://www.newswire.ca/news-releases/fp-markets-extends-trading-hours-on-10-leading-us-share-cfds-806579704.html"
+    },
+    {
+      "created_at": "2026-12-22T14:31:44Z",
+      "headline": "Costco Wholesale Corporation Announces Exclusive Cur\u00e9l Skincare Offering",
+      "source": "fiscal.ai",
+      "symbols": [
+        "COST"
+      ],
+      "url": "https://www.prnewswire.com/news-releases/curel-japanese-skincare-brings-japans-no-1-skincare-brand-for-sensitive-skin-to-costco-302973107.html"
+    },
+    {
+      "created_at": "2026-12-22T14:31:33Z",
+      "headline": "Piper Sandler Maintains Buy Rating and Raises Tesla Price Target to $490",
+      "source": "fiscal.ai",
+      "symbols": [
+        "TSLA"
+      ],
+      "url": "https://www.moomoo.com/news/post/1008296036/piper-sandler-maintains-tesla-tslaus-with-buy-rating-raises-target"
+    },
+    {
+      "created_at": "2026-12-22T14:31:28Z",
+      "headline": "Wells Fargo Names Broadcom a Top Pick for 2027",
+      "source": "fiscal.ai",
+      "symbols": [
+        "AVGO"
+      ],
+      "url": "https://www.moomoo.com/news/flash/1008295229/wells-fargo-names-amd-and-broadcom-as-top-picks-for"
+    },
+    {
+      "created_at": "2026-12-22T14:31:24Z",
+      "headline": "Walmart Expands Retail Distribution of AXIL Brands Products",
+      "source": "fiscal.ai",
+      "symbols": [
+        "WMT"
+      ],
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3425895/0/en/axil-brands-expands-walmart-distribution-of-mx-lt-passive-mx-lt-pro-and-gs-all-in-one-ear-buds-to-approximately-424-additional-stores.html"
+    },
+    {
+      "created_at": "2026-12-22T13:02:37Z",
+      "headline": "JPMorgan Adjusts Tesla Price Target to $385",
+      "source": "fiscal.ai",
+      "symbols": [
+        "TSLA"
+      ],
+      "url": "https://www.marketscreener.com/news/jpmorgan-adjusts-price-target-on-tesla-to-385-from-380-ce7850d3d18aff2d"
+    },
+    {
+      "created_at": "2026-12-22T13:01:42Z",
+      "headline": "Visa Releases Annual Holiday Retail Spend Monitor Findings",
+      "source": "fiscal.ai",
+      "symbols": [
+        "V"
+      ],
+      "url": "https://stocktwits.com/symbol/V/news"
+    },
+    {
+      "created_at": "2026-12-22T12:31:34Z",
+      "headline": "KeyBanc Adjusts Meta Platforms Price Target to $880",
+      "source": "fiscal.ai",
+      "symbols": [
+        "META"
+      ],
+      "url": "https://www.moomoo.com/news/post/1008285151/keybanc-maintains-meta-platforms-metaus-with-buy-rating-cuts-target"
+    },
+    {
+      "created_at": "2026-12-22T11:32:04Z",
+      "headline": "Alphabet and Microsoft Targeted by Italian Competition Authority Probe",
+      "source": "fiscal.ai",
+      "symbols": [
+        "MSFT"
+      ],
+      "url": "https://www.marketscreener.com/news/alphabet-microsoft-face-italian-competition-authority-probe-ce7850d3de88f522"
+    },
+    {
+      "created_at": "2026-12-22T11:31:53Z",
+      "headline": "Meta Platforms Faces India Scrutiny Over Decision to Bar Rival AI Agents From WhatsApp",
+      "source": "fiscal.ai",
+      "symbols": [
+        "META"
+      ],
+      "url": "https://www.marketscreener.com/news/meta-platforms-faces-india-scrutiny-over-decision-to-bar-rival-ai-agents-from-whatsapp-ce7850d3de8ff727"
     }
   ],
   "regime": "NEUTRAL",
   "regime_score": 0.024324,
   "top_candidates": [
     {
-      "news_score": 0.0,
-      "price": 115.235,
-      "reason": "5d +6.2%; 20d +15.6%; vs SPY +9.3%; RSI 62; volume 1.4x; volatility 24.4%; news +0.00",
-      "relative_strength_20d": 0.09253,
-      "score": 0.732901,
-      "symbol": "XLC"
-    },
-    {
-      "news_score": 0.066667,
-      "price": 722.375,
-      "reason": "5d +9.6%; 20d +28.8%; vs SPY +22.5%; RSI 69; volume 1.0x; volatility 43.7%; news +0.07",
-      "relative_strength_20d": 0.22492,
-      "score": 0.721392,
+      "news_score": 0.055556,
+      "price": 733.83,
+      "reason": "5d +11.5%; 20d +22.8%; vs SPY +21.8%; RSI 78; volume 0.7x; volatility 39.2%; news +0.06",
+      "relative_strength_20d": 0.218264,
+      "score": 0.706732,
       "symbol": "META"
     },
     {
       "news_score": 0.0,
-      "price": 398.89,
-      "reason": "5d +14.8%; 20d +31.4%; vs SPY +25.0%; RSI 72; volume 0.7x; volatility 60.0%; news +0.00",
-      "relative_strength_20d": 0.250349,
-      "score": 0.657331,
+      "price": 116.04,
+      "reason": "5d +7.8%; 20d +12.4%; vs SPY +11.3%; RSI 70; volume 0.8x; volatility 22.0%; news +0.00",
+      "relative_strength_20d": 0.113465,
+      "score": 0.684752,
+      "symbol": "XLC"
+    },
+    {
+      "news_score": 0.0,
+      "price": 386.69,
+      "reason": "5d +10.7%; 20d +23.6%; vs SPY +22.6%; RSI 65; volume 0.4x; volatility 61.6%; news +0.00",
+      "relative_strength_20d": 0.225793,
+      "score": 0.593248,
       "symbol": "AVGO"
     },
     {
       "news_score": 0.0,
-      "price": 581.475,
-      "reason": "5d +9.2%; 20d +13.9%; vs SPY +7.6%; RSI 49; volume 0.8x; volatility 49.9%; news +0.00",
-      "relative_strength_20d": 0.075992,
-      "score": 0.571102,
-      "symbol": "CAT"
-    },
-    {
-      "news_score": 0.0,
-      "price": 168.52,
-      "reason": "5d +10.2%; 20d +13.2%; vs SPY +6.9%; RSI 55; volume 0.7x; volatility 50.3%; news +0.00",
-      "relative_strength_20d": 0.068594,
-      "score": 0.568723,
-      "symbol": "XLK"
-    },
-    {
-      "news_score": 0.0,
-      "price": 677.575,
-      "reason": "5d +7.4%; 20d +11.3%; vs SPY +5.0%; RSI 54; volume 0.8x; volatility 38.0%; news +0.00",
-      "relative_strength_20d": 0.049997,
-      "score": 0.554066,
-      "symbol": "QQQ"
-    },
-    {
-      "news_score": 0.0,
-      "price": 63.06,
-      "reason": "5d +6.2%; 20d +11.1%; vs SPY +4.8%; RSI 60; volume 0.7x; volatility 30.3%; news +0.00",
-      "relative_strength_20d": 0.047822,
-      "score": 0.543121,
+      "price": 63.325,
+      "reason": "5d +8.2%; 20d +9.0%; vs SPY +8.0%; RSI 63; volume 0.4x; volatility 29.5%; news +0.00",
+      "relative_strength_20d": 0.079927,
+      "score": 0.518508,
       "symbol": "NFLX"
     },
     {
+      "news_score": -0.166667,
+      "price": 271.98,
+      "reason": "5d +8.4%; 20d +6.6%; vs SPY +5.6%; RSI 64; volume 0.5x; volatility 30.9%; news -0.17",
+      "relative_strength_20d": 0.05554,
+      "score": 0.431573,
+      "symbol": "AMZN"
+    },
+    {
       "news_score": 0.0,
-      "price": 349.38,
-      "reason": "5d +3.2%; 20d +12.8%; vs SPY +6.5%; RSI 56; volume 1.0x; volatility 36.9%; news +0.00",
-      "relative_strength_20d": 0.064879,
-      "score": 0.525951,
+      "price": 344.705,
+      "reason": "5d +4.7%; 20d +7.3%; vs SPY +6.3%; RSI 53; volume 0.3x; volatility 35.3%; news +0.00",
+      "relative_strength_20d": 0.062987,
+      "score": 0.395843,
       "symbol": "GE"
     },
     {
-      "news_score": 0.0,
-      "price": 290.81,
-      "reason": "5d +9.1%; 20d +9.6%; vs SPY +3.2%; RSI 49; volume 1.2x; volatility 47.2%; news +0.00",
-      "relative_strength_20d": 0.032488,
-      "score": 0.518778,
-      "symbol": "GOOGL"
+      "news_score": 0.333333,
+      "price": 666.8,
+      "reason": "5d +4.2%; 20d +5.0%; vs SPY +4.0%; RSI 50; volume 0.6x; volatility 19.2%; news +0.33",
+      "relative_strength_20d": 0.039755,
+      "score": 0.367849,
+      "symbol": "MA"
     },
     {
-      "news_score": 0.166667,
-      "price": 391.455,
-      "reason": "5d +8.0%; 20d +13.1%; vs SPY +6.7%; RSI 37; volume 0.9x; volatility 68.3%; news +0.17",
-      "relative_strength_20d": 0.067449,
-      "score": 0.517817,
-      "symbol": "TSLA"
+      "news_score": 0.333333,
+      "price": 433.105,
+      "reason": "5d +3.8%; 20d +5.8%; vs SPY +4.7%; RSI 53; volume 0.4x; volatility 19.6%; news +0.33",
+      "relative_strength_20d": 0.047362,
+      "score": 0.366437,
+      "symbol": "V"
+    },
+    {
+      "news_score": 0.0,
+      "price": 61.485,
+      "reason": "5d +8.7%; 20d +3.4%; vs SPY +2.4%; RSI 46; volume 0.6x; volatility 27.5%; news +0.00",
+      "relative_strength_20d": 0.024213,
+      "score": 0.290807,
+      "symbol": "XLE"
+    },
+    {
+      "news_score": 0.0,
+      "price": 668.26,
+      "reason": "5d +6.9%; 20d +2.8%; vs SPY +1.8%; RSI 49; volume 0.6x; volatility 30.6%; news +0.00",
+      "relative_strength_20d": 0.017822,
+      "score": 0.277794,
+      "symbol": "QQQ"
     }
   ],
   "universe_size": 37
