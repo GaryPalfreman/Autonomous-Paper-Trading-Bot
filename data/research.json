@@ -1,19 +1,73 @@
 {
   "benchmark_above_20d_average": true,
   "benchmark_above_50d_average": false,
-  "benchmark_price": 732.395,
+  "benchmark_price": 734.48,
   "benchmark_symbol": "SPY",
-  "breadth_above_20d_average": 0.72973,
+  "breadth_above_20d_average": 0.702703,
   "data_feed": "iex",
   "data_source": "Alpaca Market Data",
-  "generated_at": "2026-12-23T19:24:43.403306+00:00",
-  "latest_market_timestamp": "2026-12-23T19:24:43.134318518Z",
-  "market_is_open": true,
+  "generated_at": "2026-12-23T23:47:42.766143+00:00",
+  "latest_market_timestamp": "2026-12-23T21:54:03.380138809Z",
+  "market_is_open": false,
   "new_entries_allowed": true,
-  "news_articles_reviewed": 47,
-  "next_close": "2026-12-23T16:00:00-05:00",
+  "news_articles_reviewed": 50,
+  "next_close": "2026-12-24T13:00:00-05:00",
   "next_open": "2026-12-24T09:30:00-05:00",
   "recent_news": [
+    {
+      "created_at": "2026-12-23T21:31:50Z",
+      "headline": "Costco Wholesale Insider Executes Share Sale",
+      "source": "fiscal.ai",
+      "symbols": [
+        "COST"
+      ],
+      "url": "https://www.marketscreener.com/news/costco-wholesale-insider-sold-shares-worth-2-579-924-according-to-a-recent-sec-filing-ce7959dad18df225"
+    },
+    {
+      "created_at": "2026-12-23T21:31:40Z",
+      "headline": "Tesla Delivers First Cybercab to Private Customer",
+      "source": "fiscal.ai",
+      "symbols": [
+        "TSLA"
+      ],
+      "url": "https://www.moomoo.com/news/post/1008440876/tesla-delivers-cybercab-to-individual-customers-for-the-first-time"
+    },
+    {
+      "created_at": "2026-12-23T21:31:33Z",
+      "headline": "Surgery Partners Receives New Acquisition Approach",
+      "source": "fiscal.ai",
+      "symbols": [
+        "UNH"
+      ],
+      "url": "https://www.marketscreener.com/news/surgery-partners-gets-new-approach-from-party-a-ce7959dad18bf324"
+    },
+    {
+      "created_at": "2026-12-23T21:31:21Z",
+      "headline": "Visa Releases Annual Holiday Retail Spend Monitor for Canada",
+      "source": "fiscal.ai",
+      "symbols": [
+        "V"
+      ],
+      "url": "https://www.barchart.com/press-releases/9409745/canadian-holiday-spending-rises-3-5-as-online-shopping-surges-10-7"
+    },
+    {
+      "created_at": "2026-12-23T21:31:15Z",
+      "headline": "Cosmos Health Subsidiary Assigned Reseller Role in Amazon Brand Registry",
+      "source": "fiscal.ai",
+      "symbols": [
+        "AMZN"
+      ],
+      "url": "https://www.morningstar.com/news/accesswire/1563982msn/cosmos-health-granted-amazon-uk-reseller-role-for-leading-blood-glucose-monitoring-brands-including-roches-accu-chek-menarinis-glucomen-and-ascensias-contour"
+    },
+    {
+      "created_at": "2026-12-23T20:01:26Z",
+      "headline": "UK CMA Continues Investigation into Microsoft's Business Software Ecosystem",
+      "source": "fiscal.ai",
+      "symbols": [
+        "MSFT"
+      ],
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427018/28124/en/cma-s-microsoft-business-software-ecosystem-strategic-market-status-decision-cloud-licensing-requires-separate-consultation-2027-ai-security-and-enterprise-software-outlook.html"
+    },
     {
       "created_at": "2026-12-23T19:01:36Z",
       "headline": "UK Competition and Markets Authority Welcomes Meta's Updated Publisher Terms Plan",
@@ -139,143 +193,89 @@
         "AMZN"
       ],
       "url": "https://www.marketscreener.com/news/rosenblatt-securities-adjusts-price-target-on-amazon-com-to-360-from-335-ce7959dadc89f727"
-    },
-    {
-      "created_at": "2026-12-23T11:31:45Z",
-      "headline": "SpaceX to Acquire $250 Billion in NVIDIA Chips in 2027",
-      "source": "fiscal.ai",
-      "symbols": [
-        "NVDA"
-      ],
-      "url": "https://www.marketscreener.com/news/spacex-slated-to-acquire-roughly-250-billion-of-nvidia-chips-in-2027-ce7959dadc89f225"
-    },
-    {
-      "created_at": "2026-12-23T11:31:45Z",
-      "headline": "NVIDIA-Linked Chip Smuggling Scandal Highlights Export Control Challenges",
-      "source": "fiscal.ai",
-      "symbols": [
-        "NVDA"
-      ],
-      "url": "https://www.marketscreener.com/news/nvidia-linked-chip-smuggling-scandal-exposes-us-delays-in-blacklisting-firms-ce7959dadd8ef424"
-    },
-    {
-      "created_at": "2026-12-23T11:31:36Z",
-      "headline": "Eva Airways Purchases GE Genx-1B74/75 Backup Generators",
-      "source": "fiscal.ai",
-      "symbols": [
-        "GE"
-      ],
-      "url": "https://www.moomoo.com/hans/news/flash/1008391980/eva-airways-buys-4-genx-1b74-75-backup-generators-for"
-    },
-    {
-      "created_at": "2026-12-23T03:02:03Z",
-      "headline": "BofA Securities Adjusts Price Target for The New York Times",
-      "source": "fiscal.ai",
-      "symbols": [
-        "BAC"
-      ],
-      "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-price-target-on-new-york-times-to-82-from-75-maintains-neutral-rating-ce7850d3d08df224"
-    },
-    {
-      "created_at": "2026-12-23T03:01:28Z",
-      "headline": "Senator Elizabeth Warren Calls for DOJ Scrutiny of NVIDIA's Hugging Face Acquisition",
-      "source": "fiscal.ai",
-      "symbols": [
-        "NVDA"
-      ],
-      "url": "https://www.manilatimes.net/2026/12/23/business/foreign-business/nvidias-13b-hugging-face-acquisition-under-fire/2496223"
-    },
-    {
-      "created_at": "2026-12-23T00:01:33Z",
-      "headline": "Amazon Web Services Awards Additional Grant Funding to Change Agents Corporation",
-      "source": "fiscal.ai",
-      "symbols": [
-        "AMZN"
-      ],
-      "url": "https://www.globenewswire.com/news-release/2026/12/22/3425968/0/en/change-agents-awarded-additional-grant-funding-from-amazon-web-services-launches-catch-up-agentic-ai-video-studio.html"
     }
   ],
   "regime": "NEUTRAL",
-  "regime_score": 0.137838,
+  "regime_score": 0.121622,
   "top_candidates": [
     {
-      "news_score": 0.083333,
-      "price": 731.645,
-      "reason": "5d +8.0%; 20d +24.1%; vs SPY +21.9%; RSI 78; volume 0.4x; volatility 38.5%; news +0.08",
-      "relative_strength_20d": 0.219149,
-      "score": 0.675073,
+      "news_score": 0.111111,
+      "price": 730.28,
+      "reason": "5d +7.8%; 20d +23.9%; vs SPY +21.4%; RSI 78; volume 0.5x; volatility 38.5%; news +0.11",
+      "relative_strength_20d": 0.213924,
+      "score": 0.692654,
       "symbol": "META"
     },
     {
       "news_score": 0.0,
-      "price": 116.425,
-      "reason": "5d +7.4%; 20d +11.8%; vs SPY +9.6%; RSI 73; volume 0.5x; volatility 22.0%; news +0.00",
-      "relative_strength_20d": 0.096204,
-      "score": 0.646006,
+      "price": 116.575,
+      "reason": "5d +7.5%; 20d +12.0%; vs SPY +9.5%; RSI 73; volume 0.8x; volatility 22.0%; news +0.00",
+      "relative_strength_20d": 0.094735,
+      "score": 0.69013,
       "symbol": "XLC"
     },
     {
       "news_score": 0.0,
-      "price": 396.29,
-      "reason": "5d +10.3%; 20d +31.8%; vs SPY +29.6%; RSI 83; volume 0.3x; volatility 58.5%; news +0.00",
-      "relative_strength_20d": 0.29572,
-      "score": 0.631801,
+      "price": 399.57,
+      "reason": "5d +11.3%; 20d +32.9%; vs SPY +30.4%; RSI 84; volume 0.5x; volatility 58.6%; news +0.00",
+      "relative_strength_20d": 0.303717,
+      "score": 0.660915,
       "symbol": "AVGO"
     },
     {
       "news_score": 0.0,
-      "price": 64.48,
-      "reason": "5d +8.2%; 20d +9.5%; vs SPY +7.3%; RSI 75; volume 0.6x; volatility 29.9%; news +0.00",
-      "relative_strength_20d": 0.073117,
-      "score": 0.58243,
+      "price": 64.74,
+      "reason": "5d +8.7%; 20d +10.0%; vs SPY +7.5%; RSI 75; volume 0.8x; volatility 30.2%; news +0.00",
+      "relative_strength_20d": 0.074624,
+      "score": 0.630661,
       "symbol": "NFLX"
     },
     {
       "news_score": -0.166667,
-      "price": 354.72,
-      "reason": "5d +10.8%; 20d +11.5%; vs SPY +9.3%; RSI 59; volume 0.3x; volatility 35.2%; news -0.17",
-      "relative_strength_20d": 0.093054,
-      "score": 0.545636,
+      "price": 356.03,
+      "reason": "5d +11.2%; 20d +11.9%; vs SPY +9.4%; RSI 59; volume 0.6x; volatility 35.5%; news -0.17",
+      "relative_strength_20d": 0.094263,
+      "score": 0.5975,
       "symbol": "GE"
     },
     {
       "news_score": 0.0,
-      "price": 272.41,
-      "reason": "5d +8.9%; 20d +8.0%; vs SPY +5.8%; RSI 70; volume 0.4x; volatility 30.5%; news +0.00",
-      "relative_strength_20d": 0.057836,
-      "score": 0.488438,
+      "price": 273.21,
+      "reason": "5d +9.2%; 20d +8.3%; vs SPY +5.8%; RSI 71; volume 0.5x; volatility 30.5%; news +0.00",
+      "relative_strength_20d": 0.058098,
+      "score": 0.520982,
       "symbol": "AMZN"
     },
     {
-      "news_score": 0.166667,
-      "price": 440.89,
-      "reason": "5d +5.2%; 20d +5.8%; vs SPY +3.6%; RSI 59; volume 0.4x; volatility 19.1%; news +0.17",
-      "relative_strength_20d": 0.035815,
-      "score": 0.398154,
+      "news_score": 0.0,
+      "price": 678.1,
+      "reason": "5d +6.3%; 20d +6.5%; vs SPY +4.0%; RSI 59; volume 0.8x; volatility 29.6%; news +0.00",
+      "relative_strength_20d": 0.03951,
+      "score": 0.442977,
+      "symbol": "QQQ"
+    },
+    {
+      "news_score": 0.222222,
+      "price": 440.44,
+      "reason": "5d +5.1%; 20d +5.7%; vs SPY +3.2%; RSI 59; volume 0.6x; volatility 19.1%; news +0.22",
+      "relative_strength_20d": 0.031825,
+      "score": 0.421218,
       "symbol": "V"
     },
     {
       "news_score": -0.333333,
-      "price": 584.495,
-      "reason": "5d +7.3%; 20d +8.2%; vs SPY +6.0%; RSI 49; volume 0.4x; volatility 44.0%; news -0.33",
-      "relative_strength_20d": 0.059813,
-      "score": 0.3748,
+      "price": 586.08,
+      "reason": "5d +7.6%; 20d +8.5%; vs SPY +6.0%; RSI 50; volume 0.5x; volatility 44.2%; news -0.33",
+      "relative_strength_20d": 0.059837,
+      "score": 0.403698,
       "symbol": "CAT"
     },
     {
       "news_score": 0.0,
-      "price": 674.33,
-      "reason": "5d +5.7%; 20d +5.9%; vs SPY +3.7%; RSI 58; volume 0.3x; volatility 29.4%; news +0.00",
-      "relative_strength_20d": 0.036502,
-      "score": 0.364099,
-      "symbol": "QQQ"
-    },
-    {
-      "news_score": 0.0,
-      "price": 165.765,
-      "reason": "5d +6.1%; 20d +5.7%; vs SPY +3.5%; RSI 56; volume 0.2x; volatility 38.6%; news +0.00",
-      "relative_strength_20d": 0.034821,
-      "score": 0.341888,
+      "price": 166.835,
+      "reason": "5d +6.8%; 20d +6.4%; vs SPY +3.9%; RSI 57; volume 0.4x; volatility 38.8%; news +0.00",
+      "relative_strength_20d": 0.038733,
+      "score": 0.388388,
       "symbol": "XLK"
     }
   ],

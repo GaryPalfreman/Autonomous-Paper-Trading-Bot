@@ -7,8 +7,8 @@
     "AVGO": {
       "average_price": 389.13446999999996,
       "entry_reason": "Risk-sized 10.3% position with approximately 1.0% portfolio risk; 5d +11.0%; 20d +12.2%; vs SPY +10.6%; RSI 69; volume 0.7x; volatility 77.0%; news +0.00",
-      "highest_price": 398.89,
-      "last_price": 396.28999999999996,
+      "highest_price": 399.57,
+      "last_price": 399.57,
       "opened_at": "2026-12-18T17:57:07.171079+00:00",
       "quantity": 0.25203097739038516,
       "symbol": "AVGO"
@@ -17,7 +17,7 @@
       "average_price": 714.9122775000001,
       "entry_reason": "Risk-sized 15.7% position with approximately 1.0% portfolio risk; 5d +4.1%; 20d +19.9%; vs SPY +18.2%; RSI 68; volume 0.4x; volatility 50.7%; news +0.11",
       "highest_price": 733.8299999999999,
-      "last_price": 731.645,
+      "last_price": 730.28,
       "opened_at": "2026-12-18T17:57:07.171165+00:00",
       "quantity": 0.20837982956165915,
       "symbol": "META"
@@ -25,8 +25,8 @@
     "NFLX": {
       "average_price": 64.51223999999999,
       "entry_reason": "Risk-sized 20.0% position with approximately 1.0% portfolio risk; 5d +8.2%; 20d +9.5%; vs SPY +7.3%; RSI 75; volume 0.6x; volatility 29.9%; news +0.00",
-      "highest_price": 64.47999999999999,
-      "last_price": 64.47999999999999,
+      "highest_price": 64.74,
+      "last_price": 64.74,
       "opened_at": "2026-12-23T19:24:43.404557+00:00",
       "quantity": 2.9672238923644367,
       "symbol": "NFLX"
@@ -34,8 +34,8 @@
     "XLC": {
       "average_price": 116.09801999999999,
       "entry_reason": "Risk-sized 20.0% position with approximately 1.0% portfolio risk; 5d +7.8%; 20d +12.4%; vs SPY +11.3%; RSI 70; volume 0.8x; volatility 22.0%; news +0.00",
-      "highest_price": 116.42500000000001,
-      "last_price": 116.42500000000001,
+      "highest_price": 116.575,
+      "last_price": 116.575,
       "opened_at": "2026-12-22T19:45:35.660024+00:00",
       "quantity": 1.6444886778026362,
       "symbol": "XLC"
@@ -43,5 +43,5 @@
   },
   "realized_pnl": -48.71659260042337,
   "starting_cash": 1000.0,
-  "updated_at": "2026-12-23T19:24:43.405418+00:00"
+  "updated_at": "2026-12-23T23:47:42.767168+00:00"
 }
