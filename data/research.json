@@ -1,19 +1,82 @@
 {
   "benchmark_above_20d_average": true,
   "benchmark_above_50d_average": false,
-  "benchmark_price": 727.55,
+  "benchmark_price": 728.62,
   "benchmark_symbol": "SPY",
-  "breadth_above_20d_average": 0.540541,
+  "breadth_above_20d_average": 0.567568,
   "data_feed": "iex",
   "data_source": "Alpaca Market Data",
-  "generated_at": "2026-12-22T19:45:35.659070+00:00",
-  "latest_market_timestamp": "2026-12-22T19:45:35.475998436Z",
-  "market_is_open": true,
+  "generated_at": "2026-12-23T00:05:01.285073+00:00",
+  "latest_market_timestamp": "2026-12-22T21:58:36.404160388Z",
+  "market_is_open": false,
   "new_entries_allowed": true,
   "news_articles_reviewed": 50,
-  "next_close": "2026-12-22T16:00:00-05:00",
+  "next_close": "2026-12-23T16:00:00-05:00",
   "next_open": "2026-12-23T09:30:00-05:00",
   "recent_news": [
+    {
+      "created_at": "2026-12-23T00:01:33Z",
+      "headline": "Amazon Web Services Awards Additional Grant Funding to Change Agents Corporation",
+      "source": "fiscal.ai",
+      "symbols": [
+        "AMZN"
+      ],
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3425968/0/en/change-agents-awarded-additional-grant-funding-from-amazon-web-services-launches-catch-up-agentic-ai-video-studio.html"
+    },
+    {
+      "created_at": "2026-12-22T22:31:41Z",
+      "headline": "Apple Posts Government-Mandated Notice on South Korean App Store Violations",
+      "source": "fiscal.ai",
+      "symbols": [
+        "AAPL"
+      ],
+      "url": "https://appleosophy.com/wire/snu06wi/"
+    },
+    {
+      "created_at": "2026-12-22T22:31:36Z",
+      "headline": "JPMorgan Chase & Co. Reports Increase in Voting Rights in Intertek Group",
+      "source": "fiscal.ai",
+      "symbols": [
+        "JPM"
+      ],
+      "url": "https://www.investegate.co.uk/announcement/rns/intertek-group--itrk/holding-s-in-company/9939385"
+    },
+    {
+      "created_at": "2026-12-22T21:31:44Z",
+      "headline": "Raymond James Analysts Comment on UnitedHealth Group Guidance",
+      "source": "fiscal.ai",
+      "symbols": [
+        "UNH"
+      ],
+      "url": "https://www.moomoo.com/hans/news/post/1008317735/health-care-roundup-market-talk"
+    },
+    {
+      "created_at": "2026-12-22T20:02:36Z",
+      "headline": "S&P Global Ratings Downgrades NVIDIA to 'AA-' with Negative Outlook",
+      "source": "fiscal.ai",
+      "symbols": [
+        "NVDA"
+      ],
+      "url": "https://www.marketscreener.com/news/nvidia-downgraded-to-aa-by-s-p-outlook-negative-ce7959dad98ffe23"
+    },
+    {
+      "created_at": "2026-12-22T20:02:34Z",
+      "headline": "JPMorgan Chase & Co. Discloses Major Holding in Burberry Group PLC",
+      "source": "fiscal.ai",
+      "symbols": [
+        "JPM"
+      ],
+      "url": "https://www.investegate.co.uk/announcement/rns/burberry-group--brby/holding-s-in-company/9939759"
+    },
+    {
+      "created_at": "2026-12-22T20:01:36Z",
+      "headline": "Microsoft Resolves Xbox Service Outage",
+      "source": "fiscal.ai",
+      "symbols": [
+        "MSFT"
+      ],
+      "url": "https://www.marketscreener.com/news/microsoft-resolves-xbox-outage-citing-server-issue-update-ce7959dad888f527"
+    },
     {
       "created_at": "2026-12-22T19:01:50Z",
       "headline": "Bank of America CEO Brian Moynihan Discusses Congressional Outlook for Banking",
@@ -130,153 +193,90 @@
         "TSLA"
       ],
       "url": "https://www.moomoo.com/news/post/1008296036/piper-sandler-maintains-tesla-tslaus-with-buy-rating-raises-target"
-    },
-    {
-      "created_at": "2026-12-22T14:31:28Z",
-      "headline": "Wells Fargo Names Broadcom a Top Pick for 2027",
-      "source": "fiscal.ai",
-      "symbols": [
-        "AVGO"
-      ],
-      "url": "https://www.moomoo.com/news/flash/1008295229/wells-fargo-names-amd-and-broadcom-as-top-picks-for"
-    },
-    {
-      "created_at": "2026-12-22T14:31:24Z",
-      "headline": "Walmart Expands Retail Distribution of AXIL Brands Products",
-      "source": "fiscal.ai",
-      "symbols": [
-        "WMT"
-      ],
-      "url": "https://www.globenewswire.com/news-release/2026/12/22/3425895/0/en/axil-brands-expands-walmart-distribution-of-mx-lt-passive-mx-lt-pro-and-gs-all-in-one-ear-buds-to-approximately-424-additional-stores.html"
-    },
-    {
-      "created_at": "2026-12-22T13:02:37Z",
-      "headline": "JPMorgan Adjusts Tesla Price Target to $385",
-      "source": "fiscal.ai",
-      "symbols": [
-        "TSLA"
-      ],
-      "url": "https://www.marketscreener.com/news/jpmorgan-adjusts-price-target-on-tesla-to-385-from-380-ce7850d3d18aff2d"
-    },
-    {
-      "created_at": "2026-12-22T13:01:42Z",
-      "headline": "Visa Releases Annual Holiday Retail Spend Monitor Findings",
-      "source": "fiscal.ai",
-      "symbols": [
-        "V"
-      ],
-      "url": "https://stocktwits.com/symbol/V/news"
-    },
-    {
-      "created_at": "2026-12-22T12:31:34Z",
-      "headline": "KeyBanc Adjusts Meta Platforms Price Target to $880",
-      "source": "fiscal.ai",
-      "symbols": [
-        "META"
-      ],
-      "url": "https://www.moomoo.com/news/post/1008285151/keybanc-maintains-meta-platforms-metaus-with-buy-rating-cuts-target"
-    },
-    {
-      "created_at": "2026-12-22T11:32:04Z",
-      "headline": "Alphabet and Microsoft Targeted by Italian Competition Authority Probe",
-      "source": "fiscal.ai",
-      "symbols": [
-        "MSFT"
-      ],
-      "url": "https://www.marketscreener.com/news/alphabet-microsoft-face-italian-competition-authority-probe-ce7850d3de88f522"
-    },
-    {
-      "created_at": "2026-12-22T11:31:53Z",
-      "headline": "Meta Platforms Faces India Scrutiny Over Decision to Bar Rival AI Agents From WhatsApp",
-      "source": "fiscal.ai",
-      "symbols": [
-        "META"
-      ],
-      "url": "https://www.marketscreener.com/news/meta-platforms-faces-india-scrutiny-over-decision-to-bar-rival-ai-agents-from-whatsapp-ce7850d3de8ff727"
     }
   ],
   "regime": "NEUTRAL",
-  "regime_score": 0.024324,
+  "regime_score": 0.040541,
   "top_candidates": [
     {
-      "news_score": 0.055556,
-      "price": 733.83,
-      "reason": "5d +11.5%; 20d +22.8%; vs SPY +21.8%; RSI 78; volume 0.7x; volatility 39.2%; news +0.06",
-      "relative_strength_20d": 0.218264,
-      "score": 0.706732,
+      "news_score": 0.0,
+      "price": 731.92,
+      "reason": "5d +11.2%; 20d +22.5%; vs SPY +21.4%; RSI 78; volume 1.0x; volatility 39.2%; news +0.00",
+      "relative_strength_20d": 0.213581,
+      "score": 0.739334,
       "symbol": "META"
     },
     {
       "news_score": 0.0,
-      "price": 116.04,
-      "reason": "5d +7.8%; 20d +12.4%; vs SPY +11.3%; RSI 70; volume 0.8x; volatility 22.0%; news +0.00",
-      "relative_strength_20d": 0.113465,
-      "score": 0.684752,
+      "price": 116.24,
+      "reason": "5d +8.0%; 20d +12.6%; vs SPY +11.4%; RSI 70; volume 1.0x; volatility 22.0%; news +0.00",
+      "relative_strength_20d": 0.113916,
+      "score": 0.722817,
       "symbol": "XLC"
     },
     {
       "news_score": 0.0,
-      "price": 386.69,
-      "reason": "5d +10.7%; 20d +23.6%; vs SPY +22.6%; RSI 65; volume 0.4x; volatility 61.6%; news +0.00",
-      "relative_strength_20d": 0.225793,
-      "score": 0.593248,
+      "price": 389.035,
+      "reason": "5d +11.4%; 20d +24.3%; vs SPY +23.2%; RSI 66; volume 0.5x; volatility 61.4%; news +0.00",
+      "relative_strength_20d": 0.231802,
+      "score": 0.609618,
       "symbol": "AVGO"
     },
     {
       "news_score": 0.0,
-      "price": 63.325,
-      "reason": "5d +8.2%; 20d +9.0%; vs SPY +8.0%; RSI 63; volume 0.4x; volatility 29.5%; news +0.00",
-      "relative_strength_20d": 0.079927,
-      "score": 0.518508,
+      "price": 63.23,
+      "reason": "5d +8.0%; 20d +8.8%; vs SPY +7.7%; RSI 63; volume 0.5x; volatility 29.5%; news +0.00",
+      "relative_strength_20d": 0.076806,
+      "score": 0.530857,
       "symbol": "NFLX"
     },
     {
-      "news_score": -0.166667,
-      "price": 271.98,
-      "reason": "5d +8.4%; 20d +6.6%; vs SPY +5.6%; RSI 64; volume 0.5x; volatility 30.9%; news -0.17",
-      "relative_strength_20d": 0.05554,
-      "score": 0.431573,
-      "symbol": "AMZN"
-    },
-    {
-      "news_score": 0.0,
-      "price": 344.705,
-      "reason": "5d +4.7%; 20d +7.3%; vs SPY +6.3%; RSI 53; volume 0.3x; volatility 35.3%; news +0.00",
-      "relative_strength_20d": 0.062987,
-      "score": 0.395843,
-      "symbol": "GE"
-    },
-    {
       "news_score": 0.333333,
-      "price": 666.8,
-      "reason": "5d +4.2%; 20d +5.0%; vs SPY +4.0%; RSI 50; volume 0.6x; volatility 19.2%; news +0.33",
-      "relative_strength_20d": 0.039755,
-      "score": 0.367849,
-      "symbol": "MA"
-    },
-    {
-      "news_score": 0.333333,
-      "price": 433.105,
-      "reason": "5d +3.8%; 20d +5.8%; vs SPY +4.7%; RSI 53; volume 0.4x; volatility 19.6%; news +0.33",
-      "relative_strength_20d": 0.047362,
-      "score": 0.366437,
+      "price": 438.64,
+      "reason": "5d +5.2%; 20d +7.1%; vs SPY +5.9%; RSI 58; volume 0.6x; volatility 19.8%; news +0.33",
+      "relative_strength_20d": 0.059391,
+      "score": 0.509753,
       "symbol": "V"
     },
     {
       "news_score": 0.0,
-      "price": 61.485,
-      "reason": "5d +8.7%; 20d +3.4%; vs SPY +2.4%; RSI 46; volume 0.6x; volatility 27.5%; news +0.00",
-      "relative_strength_20d": 0.024213,
-      "score": 0.290807,
-      "symbol": "XLE"
+      "price": 272.95,
+      "reason": "5d +8.8%; 20d +7.0%; vs SPY +5.8%; RSI 65; volume 0.7x; volatility 31.0%; news +0.00",
+      "relative_strength_20d": 0.057855,
+      "score": 0.490575,
+      "symbol": "AMZN"
     },
     {
       "news_score": 0.0,
-      "price": 668.26,
-      "reason": "5d +6.9%; 20d +2.8%; vs SPY +1.8%; RSI 49; volume 0.6x; volatility 30.6%; news +0.00",
-      "relative_strength_20d": 0.017822,
-      "score": 0.277794,
+      "price": 347.85,
+      "reason": "5d +5.7%; 20d +8.3%; vs SPY +7.1%; RSI 54; volume 0.5x; volatility 35.2%; news +0.00",
+      "relative_strength_20d": 0.071293,
+      "score": 0.472513,
+      "symbol": "GE"
+    },
+    {
+      "news_score": 0.333333,
+      "price": 669.7,
+      "reason": "5d +4.6%; 20d +5.5%; vs SPY +4.3%; RSI 52; volume 0.9x; volatility 19.5%; news +0.33",
+      "relative_strength_20d": 0.042836,
+      "score": 0.449284,
+      "symbol": "MA"
+    },
+    {
+      "news_score": 0.0,
+      "price": 670.19,
+      "reason": "5d +7.2%; 20d +3.1%; vs SPY +1.9%; RSI 50; volume 0.8x; volatility 30.5%; news +0.00",
+      "relative_strength_20d": 0.019305,
+      "score": 0.319384,
       "symbol": "QQQ"
+    },
+    {
+      "news_score": 0.0,
+      "price": 61.44,
+      "reason": "5d +8.6%; 20d +3.4%; vs SPY +2.2%; RSI 46; volume 0.8x; volatility 27.5%; news +0.00",
+      "relative_strength_20d": 0.02197,
+      "score": 0.318981,
+      "symbol": "XLE"
     }
   ],
   "universe_size": 37
