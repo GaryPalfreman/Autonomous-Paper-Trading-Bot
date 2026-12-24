@@ -1,19 +1,154 @@
 {
   "benchmark_above_20d_average": true,
-  "benchmark_above_50d_average": false,
-  "benchmark_price": 734.48,
+  "benchmark_above_50d_average": true,
+  "benchmark_price": 740.08,
   "benchmark_symbol": "SPY",
-  "breadth_above_20d_average": 0.702703,
+  "breadth_above_20d_average": 0.837838,
   "data_feed": "iex",
   "data_source": "Alpaca Market Data",
-  "generated_at": "2026-12-23T23:47:42.766143+00:00",
-  "latest_market_timestamp": "2026-12-23T21:54:03.380138809Z",
+  "generated_at": "2026-12-24T19:20:03.707490+00:00",
+  "latest_market_timestamp": "2026-12-24T18:56:04.576955372Z",
   "market_is_open": false,
   "new_entries_allowed": true,
-  "news_articles_reviewed": 50,
-  "next_close": "2026-12-24T13:00:00-05:00",
-  "next_open": "2026-12-24T09:30:00-05:00",
+  "news_articles_reviewed": 38,
+  "next_close": "2026-12-28T16:00:00-05:00",
+  "next_open": "2026-12-28T09:30:00-05:00",
   "recent_news": [
+    {
+      "created_at": "2026-12-24T19:02:00Z",
+      "headline": "JPMorgan Designates Broadcom as a Top Semiconductor Pick for 2027",
+      "source": "fiscal.ai",
+      "symbols": [
+        "AVGO"
+      ],
+      "url": "https://www.barchart.com/story/news/9430647/jpmorgan-says-broadcom-is-a-top-semiconductor-pick-for-2027-what-this-means-for-avgo-stock"
+    },
+    {
+      "created_at": "2026-12-24T19:01:31Z",
+      "headline": "UnitedHealthcare and Jefferson Health Announce Long-Term Network Agreement",
+      "source": "fiscal.ai",
+      "symbols": [
+        "UNH"
+      ],
+      "url": "https://www.quantisnow.com/insight/unitedhealthcare-and-jefferson-health-renew-relationship-with-multi-year-agreement-that-6840603"
+    },
+    {
+      "created_at": "2026-12-24T19:01:26Z",
+      "headline": "Chrome Horse Society Tequila Featured in Netflix's Emily in Paris Season 6",
+      "source": "fiscal.ai",
+      "symbols": [
+        "NFLX"
+      ],
+      "url": "https://www.morningstar.com/news/pr-newswire/20261224ne26607/chrome-horse-society-tequila-takes-center-stage-in-netflixs-emily-in-paris-season-6"
+    },
+    {
+      "created_at": "2026-12-24T19:01:18Z",
+      "headline": "Court Documents Reveal Meta Internal Discussions on AI Traffic Impact",
+      "source": "fiscal.ai",
+      "symbols": [
+        "META"
+      ],
+      "url": "https://www.techflowpost.com/en-US/newsletter/151122/meta-employees-discuss-ai-risk-of-diverting-publisher-traffic"
+    },
+    {
+      "created_at": "2026-12-24T16:01:53Z",
+      "headline": "NVIDIA Joins Frontier Model Forum",
+      "source": "fiscal.ai",
+      "symbols": [
+        "NVDA"
+      ],
+      "url": "https://www.marketscreener.com/news/nvidia-spacex-join-frontier-model-forum-as-trump-administration-seeks-stronger-ai-safety-work-ce7959dbdb89f72d"
+    },
+    {
+      "created_at": "2026-12-24T14:31:39Z",
+      "headline": "Reports Detail Continued Chinese Contracts for Restricted NVIDIA Chips",
+      "source": "fiscal.ai",
+      "symbols": [
+        "NVDA"
+      ],
+      "url": "https://www.kucoin.com/es/news/flash/chinese-firms-signed-512m-deals-for-banned-nvidia-chips-report-reveals"
+    },
+    {
+      "created_at": "2026-12-24T13:01:38Z",
+      "headline": "Tigress Financial Partners Adjusts NVIDIA Price Target",
+      "source": "fiscal.ai",
+      "symbols": [
+        "NVDA"
+      ],
+      "url": "https://www.moomoo.com/news/post/1008511824/mp-materials-nvidia-strategy-and-other-stocks-that-explain-today"
+    },
+    {
+      "created_at": "2026-12-24T11:32:03Z",
+      "headline": "ExxonMobil to Sell 70% Stake in Southwest Crete Offshore Block to Hellenic Energy",
+      "source": "fiscal.ai",
+      "symbols": [
+        "XOM"
+      ],
+      "url": "https://www.marketscreener.com/news/exxon-mobil-to-sell-70-southwest-crete-stake-to-hellenic-energy-ce7959dbd888f426"
+    },
+    {
+      "created_at": "2026-12-24T11:32:02Z",
+      "headline": "Meta Ordered to Halt Sales of Smart Glasses in Netherlands Over Privacy Concerns",
+      "source": "fiscal.ai",
+      "symbols": [
+        "META"
+      ],
+      "url": "https://www.marketscreener.com/news/meta-ordered-to-halt-sales-of-smart-glasses-in-netherlands-over-privacy-concerns-ce7959dbd889fe22"
+    },
+    {
+      "created_at": "2026-12-24T11:32:02Z",
+      "headline": "Meta Platforms COO Javier Olivan Sells Shares Worth Over $1 Million",
+      "source": "fiscal.ai",
+      "symbols": [
+        "META"
+      ],
+      "url": "https://de.marketscreener.com/boerse-nachrichten/meta-platforms-insider-verkaufte-laut-aktueller-sec-einreichung-aktien-im-wert-von-1-062-850-usd-ce7959dbd98ff12d"
+    },
+    {
+      "created_at": "2026-12-24T11:31:58Z",
+      "headline": "NVIDIA Chips Involved in Singapore Criminal Proceeds Case",
+      "source": "fiscal.ai",
+      "symbols": [
+        "NVDA"
+      ],
+      "url": "https://www.marketscreener.com/news/nvidia-chips-at-center-of-singapore-criminal-proceeds-case-against-megaspeed-ce7959dbd981f522"
+    },
+    {
+      "created_at": "2026-12-24T11:31:52Z",
+      "headline": "Amazon Declines to Release Film About OpenAI Amid Growing Business Ties",
+      "source": "fiscal.ai",
+      "symbols": [
+        "AMZN"
+      ],
+      "url": "https://www.marketscreener.com/news/amazon-declines-to-release-45-million-film-about-openai-following-growing-business-ties-ce7959dbd981f325"
+    },
+    {
+      "created_at": "2026-12-24T11:31:34Z",
+      "headline": "Broadcom Executives Report Insider Stock Sales",
+      "source": "fiscal.ai",
+      "symbols": [
+        "AVGO"
+      ],
+      "url": "https://www.moomoo.com/news/post/1008492075/broadcom-insider-sold-shares-worth-3635667-according-to-a-recent"
+    },
+    {
+      "created_at": "2026-12-24T03:01:41Z",
+      "headline": "Mastercard to Offer Risk and Chargeback Liability Services for Agentic Transactions",
+      "source": "fiscal.ai",
+      "symbols": [
+        "MA"
+      ],
+      "url": "http://www.greensheet.com/newswire&newswire_id=61952"
+    },
+    {
+      "created_at": "2026-12-24T03:01:27Z",
+      "headline": "Freedom Holding Corp. Announces $400 Million NVIDIA Equipment Order",
+      "source": "fiscal.ai",
+      "symbols": [
+        "NVDA"
+      ],
+      "url": "https://www.prnewswire.com/news-releases/freedom-holding-corp-details-planned-400-million-nvidia-equipment-order-and-ai-infrastructure-in-kazakhstan-302974563.html"
+    },
     {
       "created_at": "2026-12-23T21:31:50Z",
       "headline": "Costco Wholesale Insider Executes Share Sale",
@@ -58,225 +193,90 @@
         "AMZN"
       ],
       "url": "https://www.morningstar.com/news/accesswire/1563982msn/cosmos-health-granted-amazon-uk-reseller-role-for-leading-blood-glucose-monitoring-brands-including-roches-accu-chek-menarinis-glucomen-and-ascensias-contour"
-    },
-    {
-      "created_at": "2026-12-23T20:01:26Z",
-      "headline": "UK CMA Continues Investigation into Microsoft's Business Software Ecosystem",
-      "source": "fiscal.ai",
-      "symbols": [
-        "MSFT"
-      ],
-      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427018/28124/en/cma-s-microsoft-business-software-ecosystem-strategic-market-status-decision-cloud-licensing-requires-separate-consultation-2027-ai-security-and-enterprise-software-outlook.html"
-    },
-    {
-      "created_at": "2026-12-23T19:01:36Z",
-      "headline": "UK Competition and Markets Authority Welcomes Meta's Updated Publisher Terms Plan",
-      "source": "fiscal.ai",
-      "symbols": [
-        "META"
-      ],
-      "url": "https://www.moomoo.com/news/post/1008417247/uk-competition-watchdog-welcomes-meta-s-tweaks-to-publisher-content"
-    },
-    {
-      "created_at": "2026-12-23T19:01:31Z",
-      "headline": "DeepLumen Demonstrates Secured Agentic Commerce Enabled by Visa Intelligent Commerce",
-      "source": "fiscal.ai",
-      "symbols": [
-        "V"
-      ],
-      "url": "https://www.prnewswire.com/news-releases/deeplumen-demonstrates-secured-agentic-commerce-in-hong-kong-retail-enabled-by-visa-intelligent-commerce-the-b2a-economy-in-action-302974290.html"
-    },
-    {
-      "created_at": "2026-12-23T16:02:06Z",
-      "headline": "Meta Smart Glasses Face Potential Regulatory Ban in the Netherlands",
-      "source": "fiscal.ai",
-      "symbols": [
-        "META"
-      ],
-      "url": "https://www.marketscreener.com/news/meta-s-smart-glasses-could-face-ban-in-netherlands-amid-privacy-concerns-ce7959dade88f522"
-    },
-    {
-      "created_at": "2026-12-23T16:01:28Z",
-      "headline": "Tesla Launches FSD (Supervised) in Germany",
-      "source": "fiscal.ai",
-      "symbols": [
-        "TSLA"
-      ],
-      "url": "https://www.basenor.com/blogs/news/tesla-fsd-launches-in-germany-as-14th-european-country"
-    },
-    {
-      "created_at": "2026-12-23T16:01:27Z",
-      "headline": "NVIDIA CEO Announces New Supply Chain Control Measures",
-      "source": "fiscal.ai",
-      "symbols": [
-        "NVDA"
-      ],
-      "url": "https://michaelwest.com.au/nvidia-says-changes-will-help-it-track-where-chips-go-aap"
-    },
-    {
-      "created_at": "2026-12-23T13:01:50Z",
-      "headline": "GE Aerospace Receives Analyst Downgrade",
-      "source": "fiscal.ai",
-      "symbols": [
-        "GE"
-      ],
-      "url": "https://www.moomoo.com/hans/news/post/1008390931/dow-jones-top-energy-headlines-at-4-am-et-oil"
-    },
-    {
-      "created_at": "2026-12-23T12:32:59Z",
-      "headline": "Tesla Faces Lawsuit Over 2025 Fatal Crash in Illinois",
-      "source": "fiscal.ai",
-      "symbols": [
-        "TSLA"
-      ],
-      "url": "https://de.marketscreener.com/boerse-nachrichten/tesla-sieht-sich-mit-klage-wegen-autounfalls-in-illinois-im-jahr-2025-und-mutmasslichem-versagen-der-ce7959dadd81f72c"
-    },
-    {
-      "created_at": "2026-12-23T12:31:28Z",
-      "headline": "NVIDIA Reports $70 Billion in 2026 AI Investments",
-      "source": "fiscal.ai",
-      "symbols": [
-        "NVDA"
-      ],
-      "url": "https://www.moomoo.com/news/post/1008399244/nvidia-invests-at-least-70-billion-in-ai-sector-this"
-    },
-    {
-      "created_at": "2026-12-23T12:31:19Z",
-      "headline": "Erste Group Upgrades Broadcom to Buy Rating",
-      "source": "fiscal.ai",
-      "symbols": [
-        "AVGO"
-      ],
-      "url": "https://www.moomoo.com/hans/news/post/1008401416/erste-group-upgrades-broadcom-avgous-to-buy-rating"
-    },
-    {
-      "created_at": "2026-12-23T11:32:13Z",
-      "headline": "Deutsche Bank Adjusts Price Target on Costco Wholesale to $1,155 From $1,082",
-      "source": "fiscal.ai",
-      "symbols": [
-        "COST"
-      ],
-      "url": "https://www.marketscreener.com/news/deutsche-bank-adjusts-price-target-on-costco-wholesale-to-1-155-from-1-082-ce7959dadd80f026"
-    },
-    {
-      "created_at": "2026-12-23T11:32:01Z",
-      "headline": "Chevron, Shell, and Chinese Firms Sign Gas Exploration Deal With Kazakhstan",
-      "source": "fiscal.ai",
-      "symbols": [
-        "CVX"
-      ],
-      "url": "https://www.marketscreener.com/news/chevron-shell-chinese-firms-sign-gas-exploration-deal-with-kazakhstan-ce7959dadd8cf524"
-    },
-    {
-      "created_at": "2026-12-23T11:32:00Z",
-      "headline": "Tesla Receives German Approval to Acquire Assets of EMAG",
-      "source": "fiscal.ai",
-      "symbols": [
-        "TSLA"
-      ],
-      "url": "https://www.marketscreener.com/news/tesla-receives-german-approval-to-acquire-certain-assets-of-emag-ce7959dadd8ef725"
-    },
-    {
-      "created_at": "2026-12-23T11:31:50Z",
-      "headline": "Citic Securities Adjusts Price Target on Walmart to $125 From $120",
-      "source": "fiscal.ai",
-      "symbols": [
-        "WMT"
-      ],
-      "url": "https://www.marketscreener.com/news/citic-securities-adjusts-price-target-on-walmart-to-125-from-120-ce7959dadd81f227"
-    },
-    {
-      "created_at": "2026-12-23T11:31:49Z",
-      "headline": "Rosenblatt Securities Raises Price Target for Amazon.com",
-      "source": "fiscal.ai",
-      "symbols": [
-        "AMZN"
-      ],
-      "url": "https://www.marketscreener.com/news/rosenblatt-securities-adjusts-price-target-on-amazon-com-to-360-from-335-ce7959dadc89f727"
     }
   ],
-  "regime": "NEUTRAL",
-  "regime_score": 0.121622,
+  "regime": "RISK_ON",
+  "regime_score": 0.902703,
   "top_candidates": [
     {
-      "news_score": 0.111111,
-      "price": 730.28,
-      "reason": "5d +7.8%; 20d +23.9%; vs SPY +21.4%; RSI 78; volume 0.5x; volatility 38.5%; news +0.11",
-      "relative_strength_20d": 0.213924,
-      "score": 0.692654,
+      "news_score": 0.0,
+      "price": 737.59,
+      "reason": "5d +4.9%; 20d +21.0%; vs SPY +17.4%; RSI 76; volume 0.3x; volatility 37.5%; news +0.00",
+      "relative_strength_20d": 0.174204,
+      "score": 0.634238,
       "symbol": "META"
     },
     {
       "news_score": 0.0,
-      "price": 116.575,
-      "reason": "5d +7.5%; 20d +12.0%; vs SPY +9.5%; RSI 73; volume 0.8x; volatility 22.0%; news +0.00",
-      "relative_strength_20d": 0.094735,
-      "score": 0.69013,
+      "price": 118.0,
+      "reason": "5d +6.5%; 20d +12.4%; vs SPY +8.8%; RSI 72; volume 0.4x; volatility 22.1%; news +0.00",
+      "relative_strength_20d": 0.088413,
+      "score": 0.624111,
       "symbol": "XLC"
     },
     {
-      "news_score": 0.0,
-      "price": 399.57,
-      "reason": "5d +11.3%; 20d +32.9%; vs SPY +30.4%; RSI 84; volume 0.5x; volatility 58.6%; news +0.00",
-      "relative_strength_20d": 0.303717,
-      "score": 0.660915,
-      "symbol": "AVGO"
-    },
-    {
-      "news_score": 0.0,
-      "price": 64.74,
-      "reason": "5d +8.7%; 20d +10.0%; vs SPY +7.5%; RSI 75; volume 0.8x; volatility 30.2%; news +0.00",
-      "relative_strength_20d": 0.074624,
-      "score": 0.630661,
+      "news_score": 0.333333,
+      "price": 65.6,
+      "reason": "5d +8.4%; 20d +10.4%; vs SPY +6.8%; RSI 75; volume 0.4x; volatility 30.3%; news +0.33",
+      "relative_strength_20d": 0.068445,
+      "score": 0.618844,
       "symbol": "NFLX"
     },
     {
-      "news_score": -0.166667,
-      "price": 356.03,
-      "reason": "5d +11.2%; 20d +11.9%; vs SPY +9.4%; RSI 59; volume 0.6x; volatility 35.5%; news -0.17",
-      "relative_strength_20d": 0.094263,
-      "score": 0.5975,
-      "symbol": "GE"
-    },
-    {
       "news_score": 0.0,
-      "price": 273.21,
-      "reason": "5d +9.2%; 20d +8.3%; vs SPY +5.8%; RSI 71; volume 0.5x; volatility 30.5%; news +0.00",
-      "relative_strength_20d": 0.058098,
-      "score": 0.520982,
+      "price": 273.89,
+      "reason": "5d +5.5%; 20d +12.1%; vs SPY +8.5%; RSI 71; volume 0.3x; volatility 27.4%; news +0.00",
+      "relative_strength_20d": 0.085052,
+      "score": 0.600411,
       "symbol": "AMZN"
     },
     {
-      "news_score": 0.0,
-      "price": 678.1,
-      "reason": "5d +6.3%; 20d +6.5%; vs SPY +4.0%; RSI 59; volume 0.8x; volatility 29.6%; news +0.00",
-      "relative_strength_20d": 0.03951,
-      "score": 0.442977,
-      "symbol": "QQQ"
+      "news_score": -0.166667,
+      "price": 360.17,
+      "reason": "5d +8.5%; 20d +13.6%; vs SPY +10.0%; RSI 63; volume 0.5x; volatility 35.3%; news -0.17",
+      "relative_strength_20d": 0.099875,
+      "score": 0.597033,
+      "symbol": "GE"
     },
     {
       "news_score": 0.222222,
-      "price": 440.44,
-      "reason": "5d +5.1%; 20d +5.7%; vs SPY +3.2%; RSI 59; volume 0.6x; volatility 19.1%; news +0.22",
-      "relative_strength_20d": 0.031825,
-      "score": 0.421218,
+      "price": 396.28,
+      "reason": "5d +2.0%; 20d +32.1%; vs SPY +28.5%; RSI 86; volume 0.3x; volatility 58.7%; news +0.22",
+      "relative_strength_20d": 0.284737,
+      "score": 0.510802,
+      "symbol": "AVGO"
+    },
+    {
+      "news_score": 0.166667,
+      "price": 447.39,
+      "reason": "5d +5.5%; 20d +5.4%; vs SPY +1.8%; RSI 62; volume 0.4x; volatility 18.8%; news +0.17",
+      "relative_strength_20d": 0.017953,
+      "score": 0.374969,
       "symbol": "V"
     },
     {
-      "news_score": -0.333333,
-      "price": 586.08,
-      "reason": "5d +7.6%; 20d +8.5%; vs SPY +6.0%; RSI 50; volume 0.5x; volatility 44.2%; news -0.33",
-      "relative_strength_20d": 0.059837,
-      "score": 0.403698,
+      "news_score": 0.0,
+      "price": 291.8,
+      "reason": "5d +4.3%; 20d +7.0%; vs SPY +3.4%; RSI 53; volume 0.4x; volatility 41.0%; news +0.00",
+      "relative_strength_20d": 0.033795,
+      "score": 0.347036,
+      "symbol": "GOOGL"
+    },
+    {
+      "news_score": 0.0,
+      "price": 588.24,
+      "reason": "5d +3.3%; 20d +8.3%; vs SPY +4.7%; RSI 59; volume 0.2x; volatility 44.2%; news +0.00",
+      "relative_strength_20d": 0.046865,
+      "score": 0.336415,
       "symbol": "CAT"
     },
     {
       "news_score": 0.0,
-      "price": 166.835,
-      "reason": "5d +6.8%; 20d +6.4%; vs SPY +3.9%; RSI 57; volume 0.4x; volatility 38.8%; news +0.00",
-      "relative_strength_20d": 0.038733,
-      "score": 0.388388,
-      "symbol": "XLK"
+      "price": 679.61,
+      "reason": "5d +2.0%; 20d +7.4%; vs SPY +3.8%; RSI 64; volume 0.5x; volatility 29.4%; news +0.00",
+      "relative_strength_20d": 0.038007,
+      "score": 0.29458,
+      "symbol": "QQQ"
     }
   ],
   "universe_size": 37
