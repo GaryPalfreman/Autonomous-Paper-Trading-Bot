@@ -6,14 +6,50 @@
   "breadth_above_20d_average": 0.837838,
   "data_feed": "iex",
   "data_source": "Alpaca Market Data",
-  "generated_at": "2026-12-24T19:20:03.707490+00:00",
+  "generated_at": "2026-12-24T23:39:21.499337+00:00",
   "latest_market_timestamp": "2026-12-24T18:56:04.576955372Z",
   "market_is_open": false,
   "new_entries_allowed": true,
-  "news_articles_reviewed": 38,
+  "news_articles_reviewed": 34,
   "next_close": "2026-12-28T16:00:00-05:00",
   "next_open": "2026-12-28T09:30:00-05:00",
   "recent_news": [
+    {
+      "created_at": "2026-12-24T22:31:36Z",
+      "headline": "JPMorgan Chase & Co. Increases Stake in Burberry Group PLC",
+      "source": "fiscal.ai",
+      "symbols": [
+        "JPM"
+      ],
+      "url": "https://www.investegate.co.uk/announcement/rns/burberry-group--brby/holding-s-in-company/9943444"
+    },
+    {
+      "created_at": "2026-12-24T22:31:36Z",
+      "headline": "JPMorgan Chase & Co. Increases Stake in Ceres Power",
+      "source": "fiscal.ai",
+      "symbols": [
+        "JPM"
+      ],
+      "url": "https://www.investegate.co.uk/announcement/rns/ceres-power-holdings--cwr/holding-s-in-company/9943886"
+    },
+    {
+      "created_at": "2026-12-24T22:31:19Z",
+      "headline": "Amazon Air Implements Volan Technology for Asset Tracking",
+      "source": "fiscal.ai",
+      "symbols": [
+        "AMZN"
+      ],
+      "url": "https://www.einpresswire.com/article/964163797/amazon-ups-healthcare-and-united-rentals-select-volan-for-operational-intelligence-in-2026"
+    },
+    {
+      "created_at": "2026-12-24T21:31:35Z",
+      "headline": "Amazon Expands Use of Volan Technology for Operational Intelligence",
+      "source": "fiscal.ai",
+      "symbols": [
+        "AMZN"
+      ],
+      "url": "https://www.einpresswire.com/article/964163797/amazon-ups-healthcare-and-united-rentals-select-volan-for-operational-intelligence-in-2026"
+    },
     {
       "created_at": "2026-12-24T19:02:00Z",
       "headline": "JPMorgan Designates Broadcom as a Top Semiconductor Pick for 2027",
@@ -157,42 +193,6 @@
         "COST"
       ],
       "url": "https://www.marketscreener.com/news/costco-wholesale-insider-sold-shares-worth-2-579-924-according-to-a-recent-sec-filing-ce7959dad18df225"
-    },
-    {
-      "created_at": "2026-12-23T21:31:40Z",
-      "headline": "Tesla Delivers First Cybercab to Private Customer",
-      "source": "fiscal.ai",
-      "symbols": [
-        "TSLA"
-      ],
-      "url": "https://www.moomoo.com/news/post/1008440876/tesla-delivers-cybercab-to-individual-customers-for-the-first-time"
-    },
-    {
-      "created_at": "2026-12-23T21:31:33Z",
-      "headline": "Surgery Partners Receives New Acquisition Approach",
-      "source": "fiscal.ai",
-      "symbols": [
-        "UNH"
-      ],
-      "url": "https://www.marketscreener.com/news/surgery-partners-gets-new-approach-from-party-a-ce7959dad18bf324"
-    },
-    {
-      "created_at": "2026-12-23T21:31:21Z",
-      "headline": "Visa Releases Annual Holiday Retail Spend Monitor for Canada",
-      "source": "fiscal.ai",
-      "symbols": [
-        "V"
-      ],
-      "url": "https://www.barchart.com/press-releases/9409745/canadian-holiday-spending-rises-3-5-as-online-shopping-surges-10-7"
-    },
-    {
-      "created_at": "2026-12-23T21:31:15Z",
-      "headline": "Cosmos Health Subsidiary Assigned Reseller Role in Amazon Brand Registry",
-      "source": "fiscal.ai",
-      "symbols": [
-        "AMZN"
-      ],
-      "url": "https://www.morningstar.com/news/accesswire/1563982msn/cosmos-health-granted-amazon-uk-reseller-role-for-leading-blood-glucose-monitoring-brands-including-roches-accu-chek-menarinis-glucomen-and-ascensias-contour"
     }
   ],
   "regime": "RISK_ON",
@@ -223,19 +223,19 @@
       "symbol": "NFLX"
     },
     {
-      "news_score": 0.0,
+      "news_score": 0.083333,
       "price": 273.89,
-      "reason": "5d +5.5%; 20d +12.1%; vs SPY +8.5%; RSI 71; volume 0.3x; volatility 27.4%; news +0.00",
+      "reason": "5d +5.5%; 20d +12.1%; vs SPY +8.5%; RSI 71; volume 0.3x; volatility 27.4%; news +0.08",
       "relative_strength_20d": 0.085052,
-      "score": 0.600411,
+      "score": 0.612911,
       "symbol": "AMZN"
     },
     {
-      "news_score": -0.166667,
+      "news_score": -0.333333,
       "price": 360.17,
-      "reason": "5d +8.5%; 20d +13.6%; vs SPY +10.0%; RSI 63; volume 0.5x; volatility 35.3%; news -0.17",
+      "reason": "5d +8.5%; 20d +13.6%; vs SPY +10.0%; RSI 63; volume 0.5x; volatility 35.3%; news -0.33",
       "relative_strength_20d": 0.099875,
-      "score": 0.597033,
+      "score": 0.572033,
       "symbol": "GE"
     },
     {

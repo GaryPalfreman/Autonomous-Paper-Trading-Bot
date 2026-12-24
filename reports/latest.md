@@ -1,6 +1,6 @@
 # Autonomous Paper Portfolio — Latest Update
 
-Generated: 2026-12-24T19:20:03.709967+00:00
+Generated: 2026-12-24T23:39:21.502034+00:00
 Market open: No
 Portfolio value: **$964.17** (-3.58%)
 Cash: **$321.89**
@@ -12,7 +12,7 @@ Long-term simulated goal: **$1,000,000** (0.0964% complete; 1,037.2x remaining)
 
 ## Market research
 - Regime: **RISK_ON** (breadth above 20-day average: 84%)
-- Source: Alpaca Market Data / iex feed; 37 liquid symbols; 38 recent articles
+- Source: Alpaca Market Data / iex feed; 37 liquid symbols; 34 recent articles
 - New entries allowed: **Yes**
 
 ## Positions
@@ -30,7 +30,7 @@ Long-term simulated goal: **$1,000,000** (0.0964% complete; 1,037.2x remaining)
 - **META +0.63** — 5d +4.9%; 20d +21.0%; vs SPY +17.4%; RSI 76; volume 0.3x; volatility 37.5%; news +0.00
 - **XLC +0.62** — 5d +6.5%; 20d +12.4%; vs SPY +8.8%; RSI 72; volume 0.4x; volatility 22.1%; news +0.00
 - **NFLX +0.62** — 5d +8.4%; 20d +10.4%; vs SPY +6.8%; RSI 75; volume 0.4x; volatility 30.3%; news +0.33
-- **AMZN +0.60** — 5d +5.5%; 20d +12.1%; vs SPY +8.5%; RSI 71; volume 0.3x; volatility 27.4%; news +0.00
-- **GE +0.60** — 5d +8.5%; 20d +13.6%; vs SPY +10.0%; RSI 63; volume 0.5x; volatility 35.3%; news -0.17
+- **AMZN +0.61** — 5d +5.5%; 20d +12.1%; vs SPY +8.5%; RSI 71; volume 0.3x; volatility 27.4%; news +0.08
+- **GE +0.57** — 5d +8.5%; 20d +13.6%; vs SPY +10.0%; RSI 63; volume 0.5x; volatility 35.3%; news -0.33
 
 > Educational simulation only. It cannot submit real brokerage orders.
