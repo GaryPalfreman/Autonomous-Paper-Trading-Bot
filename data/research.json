@@ -6,14 +6,77 @@
   "breadth_above_20d_average": 0.837838,
   "data_feed": "iex",
   "data_source": "Alpaca Market Data",
-  "generated_at": "2026-12-24T23:39:21.499337+00:00",
+  "generated_at": "2026-12-25T19:08:13.968484+00:00",
   "latest_market_timestamp": "2026-12-24T18:56:04.576955372Z",
   "market_is_open": false,
   "new_entries_allowed": true,
-  "news_articles_reviewed": 34,
+  "news_articles_reviewed": 24,
   "next_close": "2026-12-28T16:00:00-05:00",
   "next_open": "2026-12-28T09:30:00-05:00",
   "recent_news": [
+    {
+      "created_at": "2026-12-25T19:01:24Z",
+      "headline": "Broadcom Stock Declines Amidst New U.S. Export Control Legislation",
+      "source": "fiscal.ai",
+      "symbols": [
+        "AVGO"
+      ],
+      "url": "https://www.actuia.com/thematique/puces-infrastructures/"
+    },
+    {
+      "created_at": "2026-12-25T12:31:22Z",
+      "headline": "Amazon in Negotiations with Meta Platforms Regarding AI Agent Integration",
+      "source": "fiscal.ai",
+      "symbols": [
+        "META"
+      ],
+      "url": "https://www.moomoo.com/hans/news/post/1008577099"
+    },
+    {
+      "created_at": "2026-12-25T11:31:25Z",
+      "headline": "US President Signs Legislation Restricting AI Chip Exports to China",
+      "source": "fiscal.ai",
+      "symbols": [
+        "NVDA"
+      ],
+      "url": "https://www.finanzen.ch/nachrichten/aktien/nvidia-aktie-trump-unterzeichnet-gesetz-gegen-chip-exporte-nach-china-trotz-bedenken-1036852887"
+    },
+    {
+      "created_at": "2026-12-25T11:31:25Z",
+      "headline": "Reports Suggest Upcoming NVIDIA GeForce RTX 60 Series Launch",
+      "source": "fiscal.ai",
+      "symbols": [
+        "NVDA"
+      ],
+      "url": "https://www.moomoo.com/news/post/1008569046/a-surge-of-leaks-surrounding-nvidia-s-new-rtx-60"
+    },
+    {
+      "created_at": "2026-12-25T03:01:52Z",
+      "headline": "Broadcom Executives Report Multiple Insider Share Sales",
+      "source": "fiscal.ai",
+      "symbols": [
+        "AVGO"
+      ],
+      "url": "https://www.marketscreener.com/news/broadcom-insider-sold-shares-worth-5-047-232-according-to-a-recent-sec-filing-ce7959dbd98cf320"
+    },
+    {
+      "created_at": "2026-12-25T03:01:30Z",
+      "headline": "Meta to Appeal Dutch Court Ruling Halting Smart Glasses Sales",
+      "source": "fiscal.ai",
+      "symbols": [
+        "META"
+      ],
+      "url": "https://www.marketscreener.com/news/meta-to-appeal-dutch-ban-on-smartglasses-sale-ce7959dbdb89f624"
+    },
+    {
+      "created_at": "2026-12-25T01:01:36Z",
+      "headline": "Chevron Invited to Bid for Novatek's Zeebrugge Terminal Operations",
+      "source": "fiscal.ai",
+      "symbols": [
+        "CVX"
+      ],
+      "url": "https://www.moomoo.com/news/post/1008504535/countdown-to-russian-lng-ban-us-plans-major-lng-exports"
+    },
     {
       "created_at": "2026-12-24T22:31:36Z",
       "headline": "JPMorgan Chase & Co. Increases Stake in Burberry Group PLC",
@@ -130,80 +193,17 @@
         "META"
       ],
       "url": "https://www.marketscreener.com/news/meta-ordered-to-halt-sales-of-smart-glasses-in-netherlands-over-privacy-concerns-ce7959dbd889fe22"
-    },
-    {
-      "created_at": "2026-12-24T11:32:02Z",
-      "headline": "Meta Platforms COO Javier Olivan Sells Shares Worth Over $1 Million",
-      "source": "fiscal.ai",
-      "symbols": [
-        "META"
-      ],
-      "url": "https://de.marketscreener.com/boerse-nachrichten/meta-platforms-insider-verkaufte-laut-aktueller-sec-einreichung-aktien-im-wert-von-1-062-850-usd-ce7959dbd98ff12d"
-    },
-    {
-      "created_at": "2026-12-24T11:31:58Z",
-      "headline": "NVIDIA Chips Involved in Singapore Criminal Proceeds Case",
-      "source": "fiscal.ai",
-      "symbols": [
-        "NVDA"
-      ],
-      "url": "https://www.marketscreener.com/news/nvidia-chips-at-center-of-singapore-criminal-proceeds-case-against-megaspeed-ce7959dbd981f522"
-    },
-    {
-      "created_at": "2026-12-24T11:31:52Z",
-      "headline": "Amazon Declines to Release Film About OpenAI Amid Growing Business Ties",
-      "source": "fiscal.ai",
-      "symbols": [
-        "AMZN"
-      ],
-      "url": "https://www.marketscreener.com/news/amazon-declines-to-release-45-million-film-about-openai-following-growing-business-ties-ce7959dbd981f325"
-    },
-    {
-      "created_at": "2026-12-24T11:31:34Z",
-      "headline": "Broadcom Executives Report Insider Stock Sales",
-      "source": "fiscal.ai",
-      "symbols": [
-        "AVGO"
-      ],
-      "url": "https://www.moomoo.com/news/post/1008492075/broadcom-insider-sold-shares-worth-3635667-according-to-a-recent"
-    },
-    {
-      "created_at": "2026-12-24T03:01:41Z",
-      "headline": "Mastercard to Offer Risk and Chargeback Liability Services for Agentic Transactions",
-      "source": "fiscal.ai",
-      "symbols": [
-        "MA"
-      ],
-      "url": "http://www.greensheet.com/newswire&newswire_id=61952"
-    },
-    {
-      "created_at": "2026-12-24T03:01:27Z",
-      "headline": "Freedom Holding Corp. Announces $400 Million NVIDIA Equipment Order",
-      "source": "fiscal.ai",
-      "symbols": [
-        "NVDA"
-      ],
-      "url": "https://www.prnewswire.com/news-releases/freedom-holding-corp-details-planned-400-million-nvidia-equipment-order-and-ai-infrastructure-in-kazakhstan-302974563.html"
-    },
-    {
-      "created_at": "2026-12-23T21:31:50Z",
-      "headline": "Costco Wholesale Insider Executes Share Sale",
-      "source": "fiscal.ai",
-      "symbols": [
-        "COST"
-      ],
-      "url": "https://www.marketscreener.com/news/costco-wholesale-insider-sold-shares-worth-2-579-924-according-to-a-recent-sec-filing-ce7959dad18df225"
     }
   ],
   "regime": "RISK_ON",
   "regime_score": 0.902703,
   "top_candidates": [
     {
-      "news_score": 0.0,
+      "news_score": -0.066667,
       "price": 737.59,
-      "reason": "5d +4.9%; 20d +21.0%; vs SPY +17.4%; RSI 76; volume 0.3x; volatility 37.5%; news +0.00",
+      "reason": "5d +4.9%; 20d +21.0%; vs SPY +17.4%; RSI 76; volume 0.3x; volatility 37.5%; news -0.07",
       "relative_strength_20d": 0.174204,
-      "score": 0.634238,
+      "score": 0.624238,
       "symbol": "META"
     },
     {
@@ -215,6 +215,14 @@
       "symbol": "XLC"
     },
     {
+      "news_score": 0.0,
+      "price": 360.17,
+      "reason": "5d +8.5%; 20d +13.6%; vs SPY +10.0%; RSI 63; volume 0.5x; volatility 35.3%; news +0.00",
+      "relative_strength_20d": 0.099875,
+      "score": 0.622033,
+      "symbol": "GE"
+    },
+    {
       "news_score": 0.333333,
       "price": 65.6,
       "reason": "5d +8.4%; 20d +10.4%; vs SPY +6.8%; RSI 75; volume 0.4x; volatility 30.3%; news +0.33",
@@ -223,35 +231,27 @@
       "symbol": "NFLX"
     },
     {
-      "news_score": 0.083333,
+      "news_score": 0.111111,
       "price": 273.89,
-      "reason": "5d +5.5%; 20d +12.1%; vs SPY +8.5%; RSI 71; volume 0.3x; volatility 27.4%; news +0.08",
+      "reason": "5d +5.5%; 20d +12.1%; vs SPY +8.5%; RSI 71; volume 0.3x; volatility 27.4%; news +0.11",
       "relative_strength_20d": 0.085052,
-      "score": 0.612911,
+      "score": 0.617078,
       "symbol": "AMZN"
     },
     {
-      "news_score": -0.333333,
-      "price": 360.17,
-      "reason": "5d +8.5%; 20d +13.6%; vs SPY +10.0%; RSI 63; volume 0.5x; volatility 35.3%; news -0.33",
-      "relative_strength_20d": 0.099875,
-      "score": 0.572033,
-      "symbol": "GE"
-    },
-    {
-      "news_score": 0.222222,
+      "news_score": 0.166667,
       "price": 396.28,
-      "reason": "5d +2.0%; 20d +32.1%; vs SPY +28.5%; RSI 86; volume 0.3x; volatility 58.7%; news +0.22",
+      "reason": "5d +2.0%; 20d +32.1%; vs SPY +28.5%; RSI 86; volume 0.3x; volatility 58.7%; news +0.17",
       "relative_strength_20d": 0.284737,
-      "score": 0.510802,
+      "score": 0.502469,
       "symbol": "AVGO"
     },
     {
-      "news_score": 0.166667,
+      "news_score": 0.0,
       "price": 447.39,
-      "reason": "5d +5.5%; 20d +5.4%; vs SPY +1.8%; RSI 62; volume 0.4x; volatility 18.8%; news +0.17",
+      "reason": "5d +5.5%; 20d +5.4%; vs SPY +1.8%; RSI 62; volume 0.4x; volatility 18.8%; news +0.00",
       "relative_strength_20d": 0.017953,
-      "score": 0.374969,
+      "score": 0.349969,
       "symbol": "V"
     },
     {
