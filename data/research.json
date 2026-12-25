@@ -6,14 +6,23 @@
   "breadth_above_20d_average": 0.837838,
   "data_feed": "iex",
   "data_source": "Alpaca Market Data",
-  "generated_at": "2026-12-25T19:08:13.968484+00:00",
+  "generated_at": "2026-12-25T23:25:20.370695+00:00",
   "latest_market_timestamp": "2026-12-24T18:56:04.576955372Z",
   "market_is_open": false,
   "new_entries_allowed": true,
-  "news_articles_reviewed": 24,
+  "news_articles_reviewed": 25,
   "next_close": "2026-12-28T16:00:00-05:00",
   "next_open": "2026-12-28T09:30:00-05:00",
   "recent_news": [
+    {
+      "created_at": "2026-12-25T21:31:21Z",
+      "headline": "The Beanie Factory Expands Retail Presence to Over 1,200 Walmart Stores",
+      "source": "fiscal.ai",
+      "symbols": [
+        "WMT"
+      ],
+      "url": "https://news.marketersmedia.com/the-beanie-factory-brings-cleveland-knit-winter-hats-to-more-than-1200-walmart-stores-nationwide/89214312"
+    },
     {
       "created_at": "2026-12-25T19:01:24Z",
       "headline": "Broadcom Stock Declines Amidst New U.S. Export Control Legislation",
@@ -184,15 +193,6 @@
         "XOM"
       ],
       "url": "https://www.marketscreener.com/news/exxon-mobil-to-sell-70-southwest-crete-stake-to-hellenic-energy-ce7959dbd888f426"
-    },
-    {
-      "created_at": "2026-12-24T11:32:02Z",
-      "headline": "Meta Ordered to Halt Sales of Smart Glasses in Netherlands Over Privacy Concerns",
-      "source": "fiscal.ai",
-      "symbols": [
-        "META"
-      ],
-      "url": "https://www.marketscreener.com/news/meta-ordered-to-halt-sales-of-smart-glasses-in-netherlands-over-privacy-concerns-ce7959dbd889fe22"
     }
   ],
   "regime": "RISK_ON",
