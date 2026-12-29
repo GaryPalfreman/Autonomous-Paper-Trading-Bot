@@ -1,36 +1,36 @@
 # Autonomous Paper Portfolio — Latest Update
 
-Generated: 2026-12-28T23:07:54.575516+00:00
-Market open: No
-Portfolio value: **$959.56** (-4.04%)
+Generated: 2026-12-29T20:33:58.544910+00:00
+Market open: Yes
+Portfolio value: **$951.31** (-4.87%)
 Cash: **$321.89**
-Invested: **$637.67**
+Invested: **$629.42**
 Realised P/L: **$-48.72**
-SPY benchmark: **$971.05** (-2.90%)
-Excess return vs SPY: **-1.15%**
-Long-term simulated goal: **$1,000,000** (0.0960% complete; 1,042.1x remaining)
+SPY benchmark: **$968.04** (-3.20%)
+Excess return vs SPY: **-1.67%**
+Long-term simulated goal: **$1,000,000** (0.0951% complete; 1,051.2x remaining)
 
 ## Market research
 - Regime: **RISK_ON** (breadth above 20-day average: 89%)
-- Source: Alpaca Market Data / iex feed; 37 liquid symbols; 18 recent articles
+- Source: Alpaca Market Data / iex feed; 37 liquid symbols; 34 recent articles
 - New entries allowed: **Yes**
 
 ## Positions
 | Symbol | Quantity | Average | Latest | Value | Unrealised P/L |
 |---|---:|---:|---:|---:|---:|
-| AVGO | 0.25203 | $389.13 | $404.24 | $101.88 | $+3.81 |
-| META | 0.20838 | $714.91 | $728.46 | $151.80 | $+2.82 |
-| NFLX | 2.96722 | $64.51 | $64.59 | $191.65 | $+0.23 |
-| XLC | 1.64449 | $116.10 | $116.96 | $192.34 | $+1.42 |
+| AVGO | 0.25203 | $389.13 | $399.18 | $100.61 | $+2.53 |
+| META | 0.20838 | $714.91 | $722.37 | $150.53 | $+1.55 |
+| NFLX | 2.96722 | $64.51 | $63.19 | $187.48 | $-3.94 |
+| XLC | 1.64449 | $116.10 | $116.03 | $190.80 | $-0.12 |
 
 ## Trades this cycle
 - No trades. Holding cash or existing positions was the highest-ranked decision.
 
 ## Highest-ranked signals
-- **GE +0.64** — 5d +6.0%; 20d +10.9%; vs SPY +9.2%; RSI 62; volume 0.9x; volatility 34.9%; news +0.00
-- **AVGO +0.57** — 5d +3.5%; 20d +29.8%; vs SPY +28.1%; RSI 88; volume 0.4x; volatility 58.0%; news +0.00
-- **META +0.51** — 5d +2.2%; 20d +15.7%; vs SPY +14.0%; RSI 70; volume 0.7x; volatility 37.2%; news -0.17
-- **XLC +0.48** — 5d +2.9%; 20d +9.2%; vs SPY +7.5%; RSI 65; volume 0.8x; volatility 22.0%; news +0.00
-- **NFLX +0.46** — 5d +4.9%; 20d +5.9%; vs SPY +4.2%; RSI 69; volume 0.7x; volatility 30.1%; news +0.00
+- **AVGO +0.38** — 5d -0.2%; 20d +23.2%; vs SPY +22.3%; RSI 84; volume 0.3x; volatility 57.9%; news +0.00
+- **META +0.37** — 5d -0.0%; 20d +14.3%; vs SPY +13.4%; RSI 72; volume 0.3x; volatility 37.7%; news -0.07
+- **GE +0.33** — 5d +2.2%; 20d +7.6%; vs SPY +6.7%; RSI 56; volume 0.6x; volatility 34.9%; news +0.00
+- **CVX +0.31** — 5d +5.3%; 20d +1.5%; vs SPY +0.6%; RSI 53; volume 0.9x; volatility 29.0%; news +0.17
+- **AMZN +0.29** — 5d +1.6%; 20d +6.1%; vs SPY +5.2%; RSI 71; volume 0.5x; volatility 23.9%; news +0.00
 
 > Educational simulation only. It cannot submit real brokerage orders.
