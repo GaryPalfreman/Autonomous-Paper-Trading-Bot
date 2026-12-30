@@ -1,19 +1,118 @@
 {
   "benchmark_above_20d_average": true,
-  "benchmark_above_50d_average": true,
-  "benchmark_price": 736.205,
+  "benchmark_above_50d_average": false,
+  "benchmark_price": 728.505,
   "benchmark_symbol": "SPY",
-  "breadth_above_20d_average": 0.891892,
+  "breadth_above_20d_average": 0.702703,
   "data_feed": "iex",
   "data_source": "Alpaca Market Data",
-  "generated_at": "2026-12-30T01:36:36.681200+00:00",
-  "latest_market_timestamp": "2026-12-29T21:57:59.483674016Z",
-  "market_is_open": false,
+  "generated_at": "2026-12-30T19:59:33.306302+00:00",
+  "latest_market_timestamp": "2026-12-30T19:59:33.146726265Z",
+  "market_is_open": true,
   "new_entries_allowed": true,
-  "news_articles_reviewed": 32,
+  "news_articles_reviewed": 30,
   "next_close": "2026-12-30T16:00:00-05:00",
-  "next_open": "2026-12-30T09:30:00-05:00",
+  "next_open": "2026-12-31T09:30:00-05:00",
   "recent_news": [
+    {
+      "created_at": "2026-12-30T19:01:54Z",
+      "headline": "ExxonMobil Executive Comments on Papua LNG Project Strategy",
+      "source": "fiscal.ai",
+      "symbols": [
+        "XOM"
+      ],
+      "url": "https://esgnews.com/papua-lng-exxonmobil-totalenergies-investment-decision/"
+    },
+    {
+      "created_at": "2026-12-30T16:02:01Z",
+      "headline": "Meta Chief AI Officer Apologizes for Remarks at Private Event",
+      "source": "fiscal.ai",
+      "symbols": [
+        "META"
+      ],
+      "url": "https://www.barchart.com/story/news/9480319/meta-ai-chief-apologizes-for-using-a-slur-at-a-private-event"
+    },
+    {
+      "created_at": "2026-12-30T14:31:21Z",
+      "headline": "Oracle Secures Financing for OpenAI AI Chips",
+      "source": "fiscal.ai",
+      "symbols": [
+        "MSFT"
+      ],
+      "url": "https://www.moomoo.com/news/post/1008841930/market-chatter-oracle-arranges-up-to-15-7-billion-loan"
+    },
+    {
+      "created_at": "2026-12-30T12:33:05Z",
+      "headline": "Meta Platforms to Pay Italian Data Privacy Fine After Dropping Legal Challenge",
+      "source": "fiscal.ai",
+      "symbols": [
+        "META"
+      ],
+      "url": "https://www.marketscreener.com/news/meta-platforms-to-pay-italian-data-privacy-fine-after-dropping-legal-challenge-ce7959d8de81f423"
+    },
+    {
+      "created_at": "2026-12-30T11:32:17Z",
+      "headline": "Bank of America Survey on Hedge Fund Holdings",
+      "source": "fiscal.ai",
+      "symbols": [
+        "BAC"
+      ],
+      "url": "https://europeanbusinessmagazine.com/hedge-funds-pull-in-124bn-as-giants-squeeze-rivals/"
+    },
+    {
+      "created_at": "2026-12-30T11:32:17Z",
+      "headline": "Citigroup Adjusts Price Target on Bank of America",
+      "source": "fiscal.ai",
+      "symbols": [
+        "BAC"
+      ],
+      "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-bank-of-america-to-57-from-60-ce7959d8de8bf322"
+    },
+    {
+      "created_at": "2026-12-30T11:32:11Z",
+      "headline": "Itau BBA Adjusts Price Target on NVIDIA Corporation",
+      "source": "fiscal.ai",
+      "symbols": [
+        "NVDA"
+      ],
+      "url": "https://www.marketscreener.com/news/itau-bba-adjusts-price-target-on-nvidia-to-168-from-256-ce7959d8de88ff2d"
+    },
+    {
+      "created_at": "2026-12-30T11:31:14Z",
+      "headline": "States Reportedly Considering Fines for Amazon and Walmart Over Low-Wage Workers on Medicaid",
+      "source": "fiscal.ai",
+      "symbols": [
+        "AMZN"
+      ],
+      "url": "https://insurancenewsnet.com/oarticle/states-look-to-fine-walmart-amazon-for-low-wage-workers-on-medicaid-5"
+    },
+    {
+      "created_at": "2026-12-30T03:01:53Z",
+      "headline": "ExxonMobil Commences Oil Production at Liza Field in Guyana",
+      "source": "fiscal.ai",
+      "symbols": [
+        "XOM"
+      ],
+      "url": "https://caribbeannewsglobal.com/category/news/caribbean-news/page/749/?filter_by=popular7"
+    },
+    {
+      "created_at": "2026-12-30T03:01:39Z",
+      "headline": "Federal Court Injunction Impacts Perpetual Stock Contracts Including Costco",
+      "source": "fiscal.ai",
+      "symbols": [
+        "COST"
+      ],
+      "url": "https://www.moomoo.com/news/post/1008797078/us-judge-freezes-cftc-authorization-perpetual-stock-contracts-on-coinbase"
+    },
+    {
+      "created_at": "2026-12-30T03:01:18Z",
+      "headline": "Microsoft Included in Barron's 'Forgotten Forty' List for 2027",
+      "source": "fiscal.ai",
+      "symbols": [
+        "MSFT"
+      ],
+      "url": "https://www.moomoo.com/news/post/1008733779/microsoft-joins-the-forgotten-forty-and-what-else-to-buy"
+    },
     {
       "created_at": "2026-12-30T01:02:12Z",
       "headline": "JPMorgan Chase Reduces Stake in Elsight",
@@ -94,189 +193,90 @@
         "LLY"
       ],
       "url": "https://www.einnews.com/pr_news/965161023/kfsh-locally-manufactures-two-radiopharmaceuticals-to-support-alzheimer-s-disease-diagnosis"
-    },
-    {
-      "created_at": "2026-12-29T16:01:36Z",
-      "headline": "TRIP Calming Drinks Launches Nationally at Costco",
-      "source": "fiscal.ai",
-      "symbols": [
-        "COST"
-      ],
-      "url": "https://www.prnewswire.com/news-releases/valued-at-800-million-trip-enters-2027-with-396-us-growth-and-a-kendall-jenner-fronted-campaign-302974487.html"
-    },
-    {
-      "created_at": "2026-12-29T14:31:51Z",
-      "headline": "Digi Power X Secures $21.4 Million Customer Deposit for NVIDIA GPU Deployment",
-      "source": "fiscal.ai",
-      "symbols": [
-        "NVDA"
-      ],
-      "url": "https://www.marketscreener.com/news/digi-power-x-secures-21-4-million-customer-deposit-for-nvidia-gpu-deployment-ce7959d8da89f222"
-    },
-    {
-      "created_at": "2026-12-29T11:32:58Z",
-      "headline": "Kingdom Holding Sells Stakes in Meta Platforms, Inc. and Other Global Companies for $2.07 Billion",
-      "source": "fiscal.ai",
-      "symbols": [
-        "META"
-      ],
-      "url": "https://www.marketscreener.com/news/kingdom-holding-sells-stakes-in-citigroup-meta-others-for-2-07-billion-ce7959d8d88ef525"
-    },
-    {
-      "created_at": "2026-12-29T11:32:31Z",
-      "headline": "NHTSA Opens Engineering Analysis into Tesla Door Handles",
-      "source": "fiscal.ai",
-      "symbols": [
-        "TSLA"
-      ],
-      "url": "https://www.marketscreener.com/news/tesla-faces-nhtsa-engineering-probe-over-electronic-door-handle-malfunctions-ce7959d8d880f02d"
-    },
-    {
-      "created_at": "2026-12-29T11:32:31Z",
-      "headline": "Judge Closes Tesla-Musk SEC Settlement Fund",
-      "source": "fiscal.ai",
-      "symbols": [
-        "TSLA"
-      ],
-      "url": "https://de.marketscreener.com/boerse-nachrichten/tesla-musk-sec-vergleichsfonds-nach-auszahlung-von-41-5-mio-usd-von-richter-geschlossen-ce7959d8d880f125"
-    },
-    {
-      "created_at": "2026-12-29T11:32:02Z",
-      "headline": "TD Cowen Adjusts Price Target on Exxon Mobil",
-      "source": "fiscal.ai",
-      "symbols": [
-        "XOM"
-      ],
-      "url": "https://www.marketscreener.com/news/td-cowen-adjusts-price-target-on-exxon-mobil-to-189-from-193-ce7959d8d880f226"
-    },
-    {
-      "created_at": "2026-12-29T11:31:41Z",
-      "headline": "Broadcom Teams Up With Frore Systems to Cool Next-Generation AI XPUs",
-      "source": "fiscal.ai",
-      "symbols": [
-        "AVGO"
-      ],
-      "url": "https://www.marketscreener.com/news/broadcom-teams-up-with-frore-systems-to-cool-next-generation-ai-xpus-ce7959d8db8af024"
-    },
-    {
-      "created_at": "2026-12-29T11:31:29Z",
-      "headline": "JPMorgan Chase Facilitates $747 Million Payment for Zain to Syria",
-      "source": "fiscal.ai",
-      "symbols": [
-        "JPM"
-      ],
-      "url": "https://www.moomoo.com/news/post/1008726087/market-chatter-jpmorgan-facilitates-747-million-zain-payment-to-syria"
-    },
-    {
-      "created_at": "2026-12-29T11:31:29Z",
-      "headline": "Chevron Sets Record for Venezuelan Oil Exports in November",
-      "source": "fiscal.ai",
-      "symbols": [
-        "CVX"
-      ],
-      "url": "https://energynow.com/2026/12/venezuelas-oil-exports-down-in-november-to-9-month-low-shipping-data-says/"
-    },
-    {
-      "created_at": "2026-12-29T11:31:28Z",
-      "headline": "Visa Recognizes Freedom Bank Kazakhstan with Five Awards",
-      "source": "fiscal.ai",
-      "symbols": [
-        "V"
-      ],
-      "url": "https://www.quantisnow.com/insight/freedom-holdings-bank-receives-five-visa-awards-for-card-issuance-6842004"
-    },
-    {
-      "created_at": "2026-12-29T03:02:13Z",
-      "headline": "JPMorgan Chase Decreases Holdings in Liontown Resources",
-      "source": "fiscal.ai",
-      "symbols": [
-        "JPM"
-      ],
-      "url": "https://www.marketscreener.com/news/liontown-says-jpmorgan-chase-reduces-stake-shares-fall-4-ce7959d8d98df22c"
     }
   ],
-  "regime": "RISK_ON",
-  "regime_score": 0.935135,
+  "regime": "NEUTRAL",
+  "regime_score": 0.121622,
   "top_candidates": [
     {
-      "news_score": -0.083333,
-      "price": 722.1,
-      "reason": "5d -0.0%; 20d +14.3%; vs SPY +13.4%; RSI 71; volume 0.4x; volatility 37.7%; news -0.08",
-      "relative_strength_20d": 0.133736,
-      "score": 0.381009,
-      "symbol": "META"
-    },
-    {
       "news_score": 0.0,
-      "price": 397.7,
-      "reason": "5d -0.5%; 20d +22.8%; vs SPY +21.9%; RSI 83; volume 0.4x; volatility 58.0%; news +0.00",
-      "relative_strength_20d": 0.219078,
-      "score": 0.368008,
+      "price": 392.805,
+      "reason": "5d +1.0%; 20d +15.1%; vs SPY +16.2%; RSI 79; volume 0.4x; volatility 56.3%; news +0.00",
+      "relative_strength_20d": 0.161809,
+      "score": 0.443443,
       "symbol": "AVGO"
     },
     {
-      "news_score": 0.166667,
-      "price": 215.17,
-      "reason": "5d +5.3%; 20d +1.5%; vs SPY +0.6%; RSI 53; volume 1.2x; volatility 29.0%; news +0.17",
-      "relative_strength_20d": 0.005748,
-      "score": 0.352541,
+      "news_score": 0.333333,
+      "price": 213.4,
+      "reason": "5d +2.4%; 20d -0.1%; vs SPY +1.0%; RSI 54; volume 0.9x; volatility 29.1%; news +0.33",
+      "relative_strength_20d": 0.010315,
+      "score": 0.191829,
       "symbol": "CVX"
     },
     {
       "news_score": 0.0,
-      "price": 274.01,
-      "reason": "5d +1.7%; 20d +6.2%; vs SPY +5.3%; RSI 71; volume 0.6x; volatility 23.9%; news +0.00",
-      "relative_strength_20d": 0.052674,
-      "score": 0.302679,
-      "symbol": "AMZN"
-    },
-    {
-      "news_score": 0.0,
-      "price": 63.1,
-      "reason": "5d +4.2%; 20d +2.1%; vs SPY +1.2%; RSI 53; volume 1.1x; volatility 27.2%; news +0.00",
-      "relative_strength_20d": 0.012355,
-      "score": 0.297857,
-      "symbol": "XLE"
-    },
-    {
-      "news_score": 0.0,
-      "price": 354.48,
-      "reason": "5d +1.6%; 20d +7.0%; vs SPY +6.1%; RSI 55; volume 0.7x; volatility 34.9%; news +0.00",
-      "relative_strength_20d": 0.060831,
-      "score": 0.288421,
-      "symbol": "GE"
-    },
-    {
-      "news_score": 0.0,
-      "price": 115.99,
-      "reason": "5d +0.7%; 20d +6.5%; vs SPY +5.6%; RSI 63; volume 0.9x; volatility 21.9%; news +0.00",
-      "relative_strength_20d": 0.056162,
-      "score": 0.287359,
-      "symbol": "XLC"
-    },
-    {
-      "news_score": 0.0,
-      "price": 446.91,
-      "reason": "5d +3.3%; 20d +4.2%; vs SPY +3.3%; RSI 57; volume 0.6x; volatility 18.4%; news +0.00",
-      "relative_strength_20d": 0.033146,
-      "score": 0.264961,
+      "price": 443.27,
+      "reason": "5d +1.1%; 20d +4.2%; vs SPY +5.4%; RSI 63; volume 0.4x; volatility 18.3%; news +0.00",
+      "relative_strength_20d": 0.053702,
+      "score": 0.182785,
       "symbol": "V"
     },
     {
       "news_score": 0.0,
-      "price": 683.29,
-      "reason": "5d +3.7%; 20d +2.8%; vs SPY +1.9%; RSI 54; volume 0.8x; volatility 18.0%; news +0.00",
-      "relative_strength_20d": 0.019199,
-      "score": 0.254265,
+      "price": 44.395,
+      "reason": "5d +0.4%; 20d +2.9%; vs SPY +4.0%; RSI 73; volume 0.7x; volatility 11.9%; news +0.00",
+      "relative_strength_20d": 0.039819,
+      "score": 0.177979,
+      "symbol": "XLRE"
+    },
+    {
+      "news_score": 0.0,
+      "price": 350.34,
+      "reason": "5d +0.8%; 20d +4.1%; vs SPY +5.2%; RSI 59; volume 0.3x; volatility 35.0%; news +0.00",
+      "relative_strength_20d": 0.052334,
+      "score": 0.14333,
+      "symbol": "GE"
+    },
+    {
+      "news_score": 0.0,
+      "price": 270.78,
+      "reason": "5d -0.7%; 20d +3.1%; vs SPY +4.2%; RSI 80; volume 0.5x; volatility 23.8%; news +0.00",
+      "relative_strength_20d": 0.042394,
+      "score": 0.126738,
+      "symbol": "AMZN"
+    },
+    {
+      "news_score": 0.0,
+      "price": 114.25,
+      "reason": "5d -1.7%; 20d +3.4%; vs SPY +4.5%; RSI 64; volume 1.2x; volatility 22.4%; news +0.00",
+      "relative_strength_20d": 0.044767,
+      "score": 0.126668,
+      "symbol": "XLC"
+    },
+    {
+      "news_score": 0.0,
+      "price": 701.89,
+      "reason": "5d -4.1%; 20d +8.4%; vs SPY +9.5%; RSI 64; volume 0.7x; volatility 39.0%; news +0.00",
+      "relative_strength_20d": 0.094886,
+      "score": 0.118023,
+      "symbol": "META"
+    },
+    {
+      "news_score": 0.0,
+      "price": 676.62,
+      "reason": "5d +1.0%; 20d +2.2%; vs SPY +3.3%; RSI 58; volume 0.4x; volatility 18.3%; news +0.00",
+      "relative_strength_20d": 0.033304,
+      "score": 0.091537,
       "symbol": "MA"
     },
     {
       "news_score": 0.0,
-      "price": 44.88,
-      "reason": "5d +2.1%; 20d +3.7%; vs SPY +2.8%; RSI 66; volume 0.7x; volatility 11.1%; news +0.00",
-      "relative_strength_20d": 0.028363,
-      "score": 0.241851,
-      "symbol": "XLRE"
+      "price": 161.845,
+      "reason": "5d +2.0%; 20d -0.2%; vs SPY +0.9%; RSI 51; volume 0.6x; volatility 28.4%; news +0.00",
+      "relative_strength_20d": 0.009077,
+      "score": 0.056428,
+      "symbol": "XOM"
     }
   ],
   "universe_size": 37
