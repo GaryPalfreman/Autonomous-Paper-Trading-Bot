@@ -1,19 +1,82 @@
 {
   "benchmark_above_20d_average": true,
   "benchmark_above_50d_average": false,
-  "benchmark_price": 723.42,
+  "benchmark_price": 722.28,
   "benchmark_symbol": "SPY",
-  "breadth_above_20d_average": 0.459459,
+  "breadth_above_20d_average": 0.486486,
   "data_feed": "iex",
   "data_source": "Alpaca Market Data",
-  "generated_at": "2026-12-31T20:20:38.549327+00:00",
-  "latest_market_timestamp": "2026-12-31T20:20:38.261845083Z",
-  "market_is_open": true,
+  "generated_at": "2027-01-01T01:29:40.884856+00:00",
+  "latest_market_timestamp": "2026-12-31T21:47:40.036618918Z",
+  "market_is_open": false,
   "new_entries_allowed": true,
-  "news_articles_reviewed": 40,
-  "next_close": "2026-12-31T16:00:00-05:00",
+  "news_articles_reviewed": 42,
+  "next_close": "2027-01-04T16:00:00-05:00",
   "next_open": "2027-01-04T09:30:00-05:00",
   "recent_news": [
+    {
+      "created_at": "2027-01-01T00:02:08Z",
+      "headline": "NexusTek Achieves Microsoft Secure AI Productivity Specialization",
+      "source": "fiscal.ai",
+      "symbols": [
+        "MSFT"
+      ],
+      "url": "https://www.globenewswire.com/news-release/2026/12/31/3428931/0/en/nexustek-earns-microsoft-secure-ai-productivity-advanced-specialization.html"
+    },
+    {
+      "created_at": "2027-01-01T00:02:08Z",
+      "headline": "Microsoft AI Chief Outlines 2027 Technology Predictions",
+      "source": "fiscal.ai",
+      "symbols": [
+        "MSFT"
+      ],
+      "url": "https://www.marketscreener.com/news/microsoft-s-suleyman-warns-of-potential-ai-loss-of-control-incident-in-2027-ce7959d9d881f623"
+    },
+    {
+      "created_at": "2026-12-31T22:32:24Z",
+      "headline": "Nvidia-Backed Starcloud Receives FCC Approval for Orbital Data Centers",
+      "source": "fiscal.ai",
+      "symbols": [
+        "NVDA"
+      ],
+      "url": "https://www.marketscreener.com/news/nvidia-backed-starcloud-gets-us-fcc-approval-for-orbital-data-centers-ce7959d9da81f027"
+    },
+    {
+      "created_at": "2026-12-31T22:31:33Z",
+      "headline": "Apple Reportedly Agrees to Higher DRAM Costs Amid AI Infrastructure Competition",
+      "source": "fiscal.ai",
+      "symbols": [
+        "AAPL"
+      ],
+      "url": "https://www.barchart.com/story/news/9497884/apple-is-paying-up-for-memory-chips-heres-why-its-services-business-matters-more-than-ever"
+    },
+    {
+      "created_at": "2026-12-31T21:31:48Z",
+      "headline": "AWS to Increase Pricing for Reserved Nvidia B200 Capacity",
+      "source": "fiscal.ai",
+      "symbols": [
+        "AMZN"
+      ],
+      "url": "https://www.moomoo.com/stock/AMZN-US?from=share&stockId=201277&a0v5la7bquf89=e95fb8733fb82b991zyvhe00m00b58mr&uy3ubftvh0u6o8=b9ec8c3ddfb4afd81a22b577bc89eec9&xnfrr0ncac=&cc4d76fdaf5="
+    },
+    {
+      "created_at": "2026-12-31T21:31:25Z",
+      "headline": "Tesla 'Wall Connector 4' Appears in FCC Database",
+      "source": "fiscal.ai",
+      "symbols": [
+        "TSLA"
+      ],
+      "url": "https://teslant.com/en/news/eu-home-charger-rule-iso-15118-20-starts-1-january-2027-no-certificate-installers-stop-tesla-wall-connector-4-2026-12"
+    },
+    {
+      "created_at": "2026-12-31T21:31:24Z",
+      "headline": "Securities Class Action Lawsuit Filed Against NVIDIA Corporation",
+      "source": "fiscal.ai",
+      "symbols": [
+        "NVDA"
+      ],
+      "url": "https://www.reflector.com/news/national/nvda-class-action-notice-bragar-eagel-squire-p-c-announces-the-filing-of-a-class/article_7f087750-34ae-5d51-8656-f7fcd0d46561.html"
+    },
     {
       "created_at": "2026-12-31T20:01:35Z",
       "headline": "Tesla Cybercab Order Agreement Includes Resale and Buyback Restrictions",
@@ -130,153 +193,90 @@
         "AAPL"
       ],
       "url": "https://www.marketscreener.com/news/apple-insider-sold-shares-worth-853-715-according-to-a-recent-sec-filing-ce7959d9d88ffe23"
-    },
-    {
-      "created_at": "2026-12-31T11:31:47Z",
-      "headline": "Netflix Premieres Sci-Fi Drama 'We Live in Nanjing'",
-      "source": "fiscal.ai",
-      "symbols": [
-        "NFLX"
-      ],
-      "url": "https://www.prnewswire.com/news-releases/multimedia/multimedia-list/?page=2&pagesize=25"
-    },
-    {
-      "created_at": "2026-12-31T11:31:43Z",
-      "headline": "Citigroup Adjusts Price Target on JPMorgan Chase & Co. to $332 from $350",
-      "source": "fiscal.ai",
-      "symbols": [
-        "JPM"
-      ],
-      "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-jpmorgan-to-332-from-350-ce7959d9db89f225"
-    },
-    {
-      "created_at": "2026-12-31T11:31:42Z",
-      "headline": "Microsoft AI Chief Warns of Potential AI Loss-of-Control Incident in 2027",
-      "source": "fiscal.ai",
-      "symbols": [
-        "MSFT"
-      ],
-      "url": "https://www.marketscreener.com/news/microsoft-s-suleyman-warns-of-potential-ai-loss-of-control-incident-in-2027-ce7959d9d881f623"
-    },
-    {
-      "created_at": "2026-12-31T11:31:25Z",
-      "headline": "Bank of America Releases Proprietary Data on Holiday Spending Trends",
-      "source": "fiscal.ai",
-      "symbols": [
-        "BAC"
-      ],
-      "url": "https://www.moomoo.com/hans/news/post/1008947682/stop-calling-it-a-k-shaped-economy-the-data-tell"
-    },
-    {
-      "created_at": "2026-12-31T11:31:13Z",
-      "headline": "Tesla and SpaceX Lose Access to Anthropic AI Models",
-      "source": "fiscal.ai",
-      "symbols": [
-        "TSLA"
-      ],
-      "url": "https://www.varindia.com/news/spacex-tesla-lose-anthropic-ai-access-for-allegedly-using-its-models-to-build-rival-products"
-    },
-    {
-      "created_at": "2026-12-31T03:01:42Z",
-      "headline": "JPMorgan Chase & Co. Discloses Change in Shareholding in Vistry Group",
-      "source": "fiscal.ai",
-      "symbols": [
-        "JPM"
-      ],
-      "url": "https://www.investegate.co.uk/announcement/rns/vistry-group--vty/holding-s-in-company/9949335"
-    },
-    {
-      "created_at": "2026-12-31T03:01:42Z",
-      "headline": "JPMorgan Chase & Co. Discloses Change in Shareholding in Burberry Group",
-      "source": "fiscal.ai",
-      "symbols": [
-        "JPM"
-      ],
-      "url": "https://www.investegate.co.uk/announcement/rns/burberry-group--brby/holding-s-in-company/9948500"
     }
   ],
   "regime": "NEUTRAL",
-  "regime_score": -0.024324,
+  "regime_score": -0.008108,
   "top_candidates": [
     {
       "news_score": 0.0,
-      "price": 215.055,
-      "reason": "5d +3.1%; 20d -0.3%; vs SPY +1.5%; RSI 74; volume 1.0x; volatility 29.1%; news +0.00",
-      "relative_strength_20d": 0.014782,
-      "score": 0.256892,
+      "price": 215.69,
+      "reason": "5d +3.5%; 20d +0.0%; vs SPY +1.9%; RSI 74; volume 1.6x; volatility 29.2%; news +0.00",
+      "relative_strength_20d": 0.019274,
+      "score": 0.356983,
       "symbol": "CVX"
     },
     {
       "news_score": 0.0,
-      "price": 163.065,
-      "reason": "5d +2.4%; 20d -0.0%; vs SPY +1.8%; RSI 72; volume 1.0x; volatility 28.5%; news +0.00",
-      "relative_strength_20d": 0.017588,
-      "score": 0.220272,
+      "price": 163.53,
+      "reason": "5d +2.7%; 20d +0.3%; vs SPY +2.2%; RSI 72; volume 1.4x; volatility 28.6%; news +0.00",
+      "relative_strength_20d": 0.021987,
+      "score": 0.299864,
       "symbol": "XOM"
     },
     {
       "news_score": 0.0,
-      "price": 388.99,
-      "reason": "5d -2.6%; 20d +14.5%; vs SPY +16.3%; RSI 70; volume 0.2x; volatility 56.5%; news +0.00",
-      "relative_strength_20d": 0.162846,
-      "score": 0.211262,
+      "price": 386.98,
+      "reason": "5d -3.2%; 20d +13.9%; vs SPY +15.8%; RSI 69; volume 0.3x; volatility 56.7%; news +0.00",
+      "relative_strength_20d": 0.158476,
+      "score": 0.190489,
       "symbol": "AVGO"
     },
     {
+      "news_score": 0.0,
+      "price": 62.95,
+      "reason": "5d +2.3%; 20d -0.4%; vs SPY +1.5%; RSI 75; volume 0.6x; volatility 26.7%; news +0.00",
+      "relative_strength_20d": 0.015272,
+      "score": 0.153499,
+      "symbol": "XLE"
+    },
+    {
       "news_score": 0.111111,
-      "price": 270.33,
-      "reason": "5d -1.0%; 20d +3.0%; vs SPY +4.7%; RSI 78; volume 0.4x; volatility 23.8%; news +0.11",
-      "relative_strength_20d": 0.047234,
-      "score": 0.115856,
+      "price": 270.125,
+      "reason": "5d -1.1%; 20d +2.9%; vs SPY +4.8%; RSI 77; volume 0.6x; volatility 23.8%; news +0.11",
+      "relative_strength_20d": 0.048001,
+      "score": 0.133049,
       "symbol": "AMZN"
     },
     {
       "news_score": 0.0,
-      "price": 62.725,
-      "reason": "5d +1.9%; 20d -0.8%; vs SPY +1.0%; RSI 74; volume 0.4x; volatility 26.7%; news +0.00",
-      "relative_strength_20d": 0.010164,
-      "score": 0.102321,
-      "symbol": "XLE"
-    },
-    {
-      "news_score": 0.0,
-      "price": 702.19,
-      "reason": "5d -3.8%; 20d +8.7%; vs SPY +10.5%; RSI 55; volume 0.4x; volatility 38.6%; news +0.00",
-      "relative_strength_20d": 0.104863,
-      "score": 0.080519,
+      "price": 703.79,
+      "reason": "5d -3.6%; 20d +9.0%; vs SPY +10.9%; RSI 56; volume 0.6x; volatility 38.5%; news +0.00",
+      "relative_strength_20d": 0.108888,
+      "score": 0.124299,
       "symbol": "META"
     },
     {
       "news_score": 0.0,
-      "price": 113.815,
-      "reason": "5d -2.4%; 20d +3.3%; vs SPY +5.1%; RSI 59; volume 0.5x; volatility 22.3%; news +0.00",
-      "relative_strength_20d": 0.050671,
-      "score": -0.011649,
+      "price": 114.01,
+      "reason": "5d -2.2%; 20d +3.5%; vs SPY +5.4%; RSI 60; volume 0.7x; volatility 22.2%; news +0.00",
+      "relative_strength_20d": 0.053989,
+      "score": 0.032461,
       "symbol": "XLC"
     },
     {
       "news_score": 0.0,
-      "price": 348.92,
-      "reason": "5d +0.8%; 20d -2.3%; vs SPY -0.5%; RSI 59; volume 0.4x; volatility 21.6%; news +0.00",
-      "relative_strength_20d": -0.004899,
-      "score": -0.068349,
+      "price": 349.99,
+      "reason": "5d +1.1%; 20d -2.0%; vs SPY -0.0%; RSI 61; volume 0.5x; volatility 21.6%; news +0.00",
+      "relative_strength_20d": -0.000353,
+      "score": -0.021862,
       "symbol": "UNH"
     },
     {
       "news_score": 0.0,
-      "price": 434.98,
-      "reason": "5d -1.2%; 20d +0.4%; vs SPY +2.2%; RSI 55; volume 0.5x; volatility 18.6%; news +0.00",
-      "relative_strength_20d": 0.022009,
-      "score": -0.074376,
+      "price": 434.33,
+      "reason": "5d -1.4%; 20d +0.3%; vs SPY +2.2%; RSI 55; volume 0.8x; volatility 18.8%; news +0.00",
+      "relative_strength_20d": 0.022056,
+      "score": -0.042325,
       "symbol": "V"
     },
     {
-      "news_score": 0.166667,
-      "price": 62.385,
-      "reason": "5d -3.6%; 20d +3.6%; vs SPY +5.4%; RSI 52; volume 0.3x; volatility 31.2%; news +0.17",
-      "relative_strength_20d": 0.053631,
-      "score": -0.088194,
-      "symbol": "NFLX"
+      "news_score": 0.0,
+      "price": 43.69,
+      "reason": "5d -2.1%; 20d +0.7%; vs SPY +2.6%; RSI 58; volume 0.8x; volatility 13.2%; news +0.00",
+      "relative_strength_20d": 0.026374,
+      "score": -0.050228,
+      "symbol": "XLRE"
     }
   ],
   "universe_size": 37
