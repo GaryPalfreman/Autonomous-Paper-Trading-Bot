@@ -1,6 +1,6 @@
 # Autonomous Paper Portfolio — Latest Update
 
-Generated: 2027-01-01T01:29:40.886501+00:00
+Generated: 2027-01-01T20:38:20.329391+00:00
 Market open: No
 Portfolio value: **$938.13** (-6.19%)
 Cash: **$321.89**
@@ -12,7 +12,7 @@ Long-term simulated goal: **$1,000,000** (0.0938% complete; 1,066.0x remaining)
 
 ## Market research
 - Regime: **NEUTRAL** (breadth above 20-day average: 49%)
-- Source: Alpaca Market Data / iex feed; 37 liquid symbols; 42 recent articles
+- Source: Alpaca Market Data / iex feed; 37 liquid symbols; 34 recent articles
 - New entries allowed: **Yes**
 
 ## Positions
