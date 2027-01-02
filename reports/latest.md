@@ -1,6 +1,6 @@
 # Autonomous Paper Portfolio — Latest Update
 
-Generated: 2027-01-01T20:38:20.329391+00:00
+Generated: 2027-01-02T01:39:52.262931+00:00
 Market open: No
 Portfolio value: **$938.13** (-6.19%)
 Cash: **$321.89**
@@ -12,7 +12,7 @@ Long-term simulated goal: **$1,000,000** (0.0938% complete; 1,066.0x remaining)
 
 ## Market research
 - Regime: **NEUTRAL** (breadth above 20-day average: 49%)
-- Source: Alpaca Market Data / iex feed; 37 liquid symbols; 34 recent articles
+- Source: Alpaca Market Data / iex feed; 37 liquid symbols; 23 recent articles
 - New entries allowed: **Yes**
 
 ## Positions
@@ -31,6 +31,6 @@ Long-term simulated goal: **$1,000,000** (0.0938% complete; 1,066.0x remaining)
 - **XOM +0.30** — 5d +2.7%; 20d +0.3%; vs SPY +2.2%; RSI 72; volume 1.4x; volatility 28.6%; news +0.00
 - **AVGO +0.19** — 5d -3.2%; 20d +13.9%; vs SPY +15.8%; RSI 69; volume 0.3x; volatility 56.7%; news +0.00
 - **XLE +0.15** — 5d +2.3%; 20d -0.4%; vs SPY +1.5%; RSI 75; volume 0.6x; volatility 26.7%; news +0.00
-- **AMZN +0.13** — 5d -1.1%; 20d +2.9%; vs SPY +4.8%; RSI 77; volume 0.6x; volatility 23.8%; news +0.11
+- **AMZN +0.13** — 5d -1.1%; 20d +2.9%; vs SPY +4.8%; RSI 77; volume 0.6x; volatility 23.8%; news +0.08
 
 > Educational simulation only. It cannot submit real brokerage orders.
